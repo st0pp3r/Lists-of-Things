@@ -1,6 +1,6 @@
 {
   "name": "Tor Relays IPv6 IP:Port",
-  "last_updated": "2026-12-07T16:43:52.195988",
+  "last_updated": "2026-12-08T16:20:04.012578",
   "original_project": "https://onionoo.torproject.org/details",
   "changes": "Fetched Onionoo relay feed and converted to standardized format.",
   "things": [
@@ -1830,6 +1830,46 @@
     },
     {
       "thing": [
+        "[2a03:4000:64:fe8:c853:14ff:fe86:7a3d]:9001"
+      ],
+      "type": "ip:port",
+      "description": "Tor relay node (root1Moh).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "root1Moh",
+        "flags": [
+          "Fast",
+          "Guard",
+          "Running",
+          "Stable",
+          "V2Dir",
+          "Valid"
+        ],
+        "country": "de",
+        "country_name": "Germany",
+        "running": true,
+        "verified_host_names": [
+          "v2202202167805178136.megasrv.de"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/2a03:4000:64:fe8:c853:14ff:fe86:7a3d"
+      }
+    },
+    {
+      "thing": [
         "[2001:67c:e60:c0c:192:42:116:112]:443"
       ],
       "type": "ip:port",
@@ -2128,6 +2168,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -2168,6 +2209,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -2396,6 +2438,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -3709,7 +3752,6 @@
         "flags": [
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -4076,6 +4118,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -4361,6 +4404,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -5502,6 +5546,7 @@
           "HSDir",
           "Running",
           "Stable",
+          "StaleDesc",
           "V2Dir",
           "Valid"
         ],
@@ -5574,6 +5619,7 @@
         "nickname": "WanderingDwarfMiner",
         "flags": [
           "Fast",
+          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -5653,6 +5699,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -6010,6 +6057,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -6244,6 +6292,7 @@
         "nickname": "thorgodofhunger",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -6568,6 +6617,7 @@
         "nickname": "KhanKrumCloud",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -6605,6 +6655,7 @@
         "nickname": "toratako",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -7000,7 +7051,6 @@
         "nickname": "debiansRelayTor",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -7191,7 +7241,6 @@
         "nickname": "TiemanniteHGL01",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -7470,7 +7519,6 @@
       "meta": {
         "nickname": "hobbitses",
         "flags": [
-          "Fast",
           "Running",
           "Stable",
           "Valid"
@@ -8257,7 +8305,9 @@
         "nickname": "torionic",
         "flags": [
           "Fast",
+          "Guard",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -8334,6 +8384,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -8767,6 +8818,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -9296,41 +9348,6 @@
     },
     {
       "thing": [
-        "[2a11:840:21:1b::8044:bac9]:11111"
-      ],
-      "type": "ip:port",
-      "description": "Tor relay node (jiggy).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "jiggy",
-        "flags": [
-          "Fast",
-          "Running",
-          "Valid"
-        ],
-        "country": "fi",
-        "country_name": "Finland",
-        "running": false,
-        "verified_host_names": null,
-        "external_url": "https://metrics.torproject.org/rs.html#search/2a11:840:21:1b::8044:bac9"
-      }
-    },
-    {
-      "thing": [
         "[2620:18c:0:192::e0:222]:443"
       ],
       "type": "ip:port",
@@ -9747,6 +9764,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -9904,6 +9922,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -10809,8 +10828,6 @@
       "meta": {
         "nickname": "quark",
         "flags": [
-          "Fast",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -10891,6 +10908,7 @@
       "meta": {
         "nickname": "WSOSrelay",
         "flags": [
+          "Fast",
           "Running",
           "Stable",
           "V2Dir",
@@ -11335,43 +11353,6 @@
           "86-94-191-237.fixed.kpn.net"
         ],
         "external_url": "https://metrics.torproject.org/rs.html#search/2a02:a442:ba11:13::25"
-      }
-    },
-    {
-      "thing": [
-        "[2607:f1c0:f095:1e00::1]:443"
-      ],
-      "type": "ip:port",
-      "description": "Tor relay node (aT2BbDi1cDQwwIs4j).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "aT2BbDi1cDQwwIs4j",
-        "flags": [
-          "Running",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "us",
-        "country_name": "United States of America",
-        "running": false,
-        "verified_host_names": [
-          "ip66-179-242-237.pbiaas.com"
-        ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/2607:f1c0:f095:1e00::1"
       }
     },
     {
@@ -11901,7 +11882,9 @@
         "nickname": "menhera1b",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -12415,7 +12398,7 @@
         ],
         "country": "sg",
         "country_name": "Singapore",
-        "running": false,
+        "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2407:3640:2207:8882::1"
       }
@@ -12486,6 +12469,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -13430,6 +13414,7 @@
       "meta": {
         "nickname": "larkspurfra",
         "flags": [
+          "Fast",
           "Running",
           "V2Dir",
           "Valid"
@@ -13543,6 +13528,7 @@
         "nickname": "jatj",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -14531,6 +14517,46 @@
     },
     {
       "thing": [
+        "[2602:61:71d2:9d01:d0e4:d5ff:fe53:d037]:9001"
+      ],
+      "type": "ip:port",
+      "description": "Tor relay node (0xfff).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "0xfff",
+        "flags": [
+          "Fast",
+          "HSDir",
+          "Running",
+          "Stable",
+          "V2Dir",
+          "Valid"
+        ],
+        "country": "us",
+        "country_name": "United States of America",
+        "running": true,
+        "verified_host_names": [
+          "97-113-210-157.tukw.qwest.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/2602:61:71d2:9d01:d0e4:d5ff:fe53:d037"
+      }
+    },
+    {
+      "thing": [
         "[2a01:440:108:11:82:149:227:123]:9001"
       ],
       "type": "ip:port",
@@ -14553,8 +14579,6 @@
       "meta": {
         "nickname": "cryzrelay04",
         "flags": [
-          "Fast",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -15946,46 +15970,6 @@
     },
     {
       "thing": [
-        "[2a00:54c0:8031:14e8:5054:ff:fee3:eb8b]:443"
-      ],
-      "type": "ip:port",
-      "description": "Tor relay node (Unnamed).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "Unnamed",
-        "flags": [
-          "Fast",
-          "Guard",
-          "Running",
-          "Stable",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "pl",
-        "country_name": "Poland",
-        "running": false,
-        "verified_host_names": [
-          "109-206-201-138.host.skynet.net.pl"
-        ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/2a00:54c0:8031:14e8:5054:ff:fee3:eb8b"
-      }
-    },
-    {
-      "thing": [
         "[2a0c:b641:ba:e918::1]:443"
       ],
       "type": "ip:port",
@@ -16091,6 +16075,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -16559,6 +16544,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -16635,6 +16621,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -16744,6 +16731,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -16942,6 +16930,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -16982,7 +16971,10 @@
         "flags": [
           "Exit",
           "Fast",
+          "Guard",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -17655,6 +17647,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -18134,7 +18127,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "243.214.109.208.host.secureserver.net"
         ],
@@ -18537,6 +18530,42 @@
     },
     {
       "thing": [
+        "[2003:db:5f02:700:be24:11ff:fe5d:804a]:9001"
+      ],
+      "type": "ip:port",
+      "description": "Tor relay node (MeinProxmoxRelay).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "MeinProxmoxRelay",
+        "flags": [
+          "Running",
+          "Valid"
+        ],
+        "country": "de",
+        "country_name": "Germany",
+        "running": true,
+        "verified_host_names": [
+          "p5dc89a1b.dip0.t-ipconnect.de"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/2003:db:5f02:700:be24:11ff:fe5d:804a"
+      }
+    },
+    {
+      "thing": [
         "[2a02:29e0:2:6:1:1:b2e8:4015]:9001"
       ],
       "type": "ip:port",
@@ -18679,7 +18708,6 @@
         "nickname": "anonymityiscool3",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -19114,6 +19142,7 @@
         "nickname": "Quetzalcoatl",
         "flags": [
           "Exit",
+          "Fast",
           "Running",
           "V2Dir",
           "Valid"
@@ -19352,7 +19381,6 @@
       "meta": {
         "nickname": "WowieZowie",
         "flags": [
-          "Fast",
           "Running",
           "Stable",
           "V2Dir",
@@ -20814,6 +20842,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -21665,6 +21694,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -22215,6 +22245,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -22494,6 +22525,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -23743,6 +23775,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -25660,7 +25693,6 @@
         "nickname": "torbirdfalcon",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -26407,6 +26439,7 @@
         "nickname": "forest48",
         "flags": [
           "Fast",
+          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -26446,6 +26479,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -27631,6 +27665,46 @@
         "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2001:67c:e60:c0c:192:42:116:117"
+      }
+    },
+    {
+      "thing": [
+        "[2a12:89c0:3:60::1]:9001"
+      ],
+      "type": "ip:port",
+      "description": "Tor relay node (exit02).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "exit02",
+        "flags": [
+          "Fast",
+          "Guard",
+          "Running",
+          "Stable",
+          "V2Dir",
+          "Valid"
+        ],
+        "country": "fi",
+        "country_name": "Finland",
+        "running": true,
+        "verified_host_names": [
+          "exit02.nologs.lol"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/2a12:89c0:3:60::1"
       }
     },
     {
@@ -29709,6 +29783,7 @@
         "nickname": "menhera2c",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -29750,6 +29825,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -29907,6 +29983,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -31013,6 +31090,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "ro",
@@ -31326,6 +31404,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -31407,7 +31486,6 @@
         "flags": [
           "Exit",
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -31647,6 +31725,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -31923,6 +32002,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -32281,6 +32361,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -32475,6 +32556,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -33027,6 +33109,7 @@
         "flags": [
           "Fast",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -33305,6 +33388,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -33739,7 +33823,6 @@
           "Guard",
           "Running",
           "Stable",
-          "StaleDesc",
           "V2Dir",
           "Valid"
         ],
@@ -33944,7 +34027,7 @@
         ],
         "country": "se",
         "country_name": "Sweden",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2a03:d780:0:110::4"
       }
@@ -34767,7 +34850,9 @@
         "nickname": "FirstFamily",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -35165,6 +35250,7 @@
         "nickname": "menhera1",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -35325,6 +35411,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -35403,6 +35490,7 @@
         "nickname": "menhera2b",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -35571,7 +35659,7 @@
         ],
         "country": "de",
         "country_name": "Germany",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "this-is-a-tor-node---10.artikel5ev.de"
         ],
@@ -36285,7 +36373,7 @@
         ],
         "country": "at",
         "country_name": "Austria",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2a03:c100:1005:600::23"
       }
@@ -36454,7 +36542,7 @@
     },
     {
       "thing": [
-        "[2003:e6:972d:8100:66ae:b9fc:e508:bfeb]:9001"
+        "[2003:e6:970f:9d00:66ae:b9fc:e508:bfeb]:9001"
       ],
       "type": "ip:port",
       "description": "Tor relay node (0hmT0r).",
@@ -36485,9 +36573,9 @@
         "country_name": "Germany",
         "running": true,
         "verified_host_names": [
-          "p54b9141d.dip0.t-ipconnect.de"
+          "p5dc6fa88.dip0.t-ipconnect.de"
         ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/2003:e6:972d:8100:66ae:b9fc:e508:bfeb"
+        "external_url": "https://metrics.torproject.org/rs.html#search/2003:e6:970f:9d00:66ae:b9fc:e508:bfeb"
       }
     },
     {
@@ -36556,6 +36644,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -37288,7 +37377,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "Guard",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -37773,6 +37864,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "Guard",
           "Running",
           "Stable",
           "V2Dir",
@@ -37966,6 +38058,7 @@
         "nickname": "VmAdmin007",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -38821,6 +38914,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -39535,6 +39629,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -39611,7 +39706,6 @@
         "nickname": "slarty1",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -39786,6 +39880,42 @@
     },
     {
       "thing": [
+        "[2a0a:3840:8078:31:0:504e:1ff0:1337]:9001"
+      ],
+      "type": "ip:port",
+      "description": "Tor relay node (GhostBeeRelay).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "GhostBeeRelay",
+        "flags": [
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "504e1ff0.host.njalla.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/2a0a:3840:8078:31:0:504e:1ff0:1337"
+      }
+    },
+    {
+      "thing": [
         "[2001:67c:e60:c0c:192:42:116:153]:443"
       ],
       "type": "ip:port",
@@ -39889,7 +40019,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -40718,6 +40850,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -41145,6 +41278,7 @@
         "nickname": "InVinoVeritas5",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -41655,7 +41789,9 @@
         "nickname": "ValThor",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -41933,7 +42069,7 @@
         ],
         "country": "de",
         "country_name": "Germany",
-        "running": false,
+        "running": true,
         "verified_host_names": [
           "ip87-106-161-235.pbiaas.com"
         ],
@@ -42362,6 +42498,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -42595,6 +42732,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -43192,7 +43330,6 @@
         "nickname": "littleBroomstick",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -44351,6 +44488,41 @@
     },
     {
       "thing": [
+        "[2604:a880:800:10::104:9001]:8080"
+      ],
+      "type": "ip:port",
+      "description": "Tor relay node (Rhea).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "Rhea",
+        "flags": [
+          "Running",
+          "V2Dir",
+          "Valid"
+        ],
+        "country": "us",
+        "country_name": "United States of America",
+        "running": true,
+        "verified_host_names": null,
+        "external_url": "https://metrics.torproject.org/rs.html#search/2604:a880:800:10::104:9001"
+      }
+    },
+    {
+      "thing": [
         "[2620:7:6003::ffff:c759:e640]:82"
       ],
       "type": "ip:port",
@@ -44532,6 +44704,7 @@
         "nickname": "Lightningmtts942",
         "flags": [
           "Fast",
+          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -44579,7 +44752,7 @@
         ],
         "country": "at",
         "country_name": "Austria",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2a03:c100:1005:600::23"
       }
@@ -45070,6 +45243,7 @@
         "nickname": "Route64TorRelay",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -45503,7 +45677,9 @@
         "nickname": "aergia",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -45821,6 +45997,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "nl",
@@ -46540,47 +46717,6 @@
     },
     {
       "thing": [
-        "[2001:67c:13c::35]:443"
-      ],
-      "type": "ip:port",
-      "description": "Tor relay node (taz).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "taz",
-        "flags": [
-          "Fast",
-          "Guard",
-          "HSDir",
-          "Running",
-          "Stable",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "de",
-        "country_name": "Germany",
-        "running": true,
-        "verified_host_names": [
-          "kodos.taz.de"
-        ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/2001:67c:13c::35"
-      }
-    },
-    {
-      "thing": [
         "[2a01:4f8:1c0c:6f8c::2]:443"
       ],
       "type": "ip:port",
@@ -46604,7 +46740,6 @@
         "nickname": "peep",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -47058,9 +47193,7 @@
         "country": "ua",
         "country_name": "Ukraine",
         "running": true,
-        "verified_host_names": [
-          "tor107.ip-connect.info"
-        ],
+        "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2001:67c:440:f887:194:147:140:107"
       }
     },
@@ -47253,15 +47386,15 @@
         "flags": [
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
+          "StaleDesc",
           "V2Dir",
           "Valid"
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": false,
+        "running": true,
         "verified_host_names": [
           "76-235-207-28.lightspeed.toldoh.sbcglobal.net"
         ],
@@ -47374,7 +47507,6 @@
         "flags": [
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -47382,7 +47514,7 @@
         ],
         "country": "fr",
         "country_name": "France",
-        "running": false,
+        "running": true,
         "verified_host_names": [
           "planet.cyberphunk.org"
         ],
@@ -47658,7 +47790,7 @@
         ],
         "country": "ua",
         "country_name": "Ukraine",
-        "running": false,
+        "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2a0f:e586:f:f:a052:2166:bef9:a432"
       }
@@ -48522,7 +48654,6 @@
         "nickname": "ams01",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -49319,6 +49450,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -49760,6 +49892,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "ro",
@@ -49992,7 +50125,7 @@
         "nickname": "RelayGeek15",
         "flags": [
           "Fast",
-          "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -50311,6 +50444,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -50558,44 +50692,6 @@
     },
     {
       "thing": [
-        "[2001:4ba0:cafe:f88::1]:9001"
-      ],
-      "type": "ip:port",
-      "description": "Tor relay node (colon).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "colon",
-        "flags": [
-          "Fast",
-          "Running",
-          "Stable",
-          "Valid"
-        ],
-        "country": "de",
-        "country_name": "Germany",
-        "running": true,
-        "verified_host_names": [
-          "colon.stoerte.net"
-        ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/2001:4ba0:cafe:f88::1"
-      }
-    },
-    {
-      "thing": [
         "[2602:fc05::171]:9001"
       ],
       "type": "ip:port",
@@ -50621,7 +50717,6 @@
           "Exit",
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -51370,7 +51465,10 @@
         "flags": [
           "Exit",
           "Fast",
+          "Guard",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -51648,6 +51746,7 @@
         "flags": [
           "Fast",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -52377,7 +52476,6 @@
         "flags": [
           "Exit",
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -52422,7 +52520,7 @@
         ],
         "country": "de",
         "country_name": "Germany",
-        "running": false,
+        "running": true,
         "verified_host_names": [
           "ip212-227-65-91.pbiaas.com"
         ],
@@ -52935,6 +53033,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -52942,7 +53041,7 @@
         ],
         "country": "nl",
         "country_name": "Netherlands",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "tor8.as215248.net"
         ],
@@ -53330,6 +53429,7 @@
         "nickname": "NYCBUG1",
         "flags": [
           "Fast",
+          "Guard",
           "Running",
           "Stable",
           "V2Dir",
@@ -53536,7 +53636,7 @@
         ],
         "country": "se",
         "country_name": "Sweden",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "172-232-134-231.ip.linodeusercontent.com"
         ],
@@ -54082,16 +54182,13 @@
         "nickname": "Skverebu",
         "flags": [
           "Fast",
-          "Guard",
-          "HSDir",
           "Running",
-          "Stable",
           "V2Dir",
           "Valid"
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": false,
+        "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2a11:840:68:1b::e6d9:5133"
       }
@@ -54702,6 +54799,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -55213,7 +55311,6 @@
         "flags": [
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -55413,7 +55510,6 @@
         "nickname": "HOtDOgRelay",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -55699,7 +55795,7 @@
         ],
         "country": "gb",
         "country_name": "United Kingdom of Great Britain and Northern Ireland",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "gill-21-b2-v4wan-176445-cust8.vm41.cable.virginm.net"
         ],
@@ -55775,6 +55871,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -56595,7 +56692,6 @@
         "nickname": "voidgb0",
         "flags": [
           "Running",
-          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -57151,6 +57247,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -57514,6 +57611,7 @@
         "nickname": "gnampf4i32",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -58377,7 +58475,6 @@
       "meta": {
         "nickname": "RealityNews8",
         "flags": [
-          "Fast",
           "Running",
           "Stable",
           "V2Dir",
@@ -59011,7 +59108,6 @@
         "nickname": "dnslgbtonion3",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -59606,7 +59702,6 @@
           "Exit",
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -60467,6 +60562,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "us",
@@ -60501,7 +60597,6 @@
         "nickname": "PoComptonRelay",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -60665,6 +60760,7 @@
         "flags": [
           "Fast",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -61012,6 +61108,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -61523,7 +61620,6 @@
         "nickname": "menhera100G1d",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -61682,7 +61778,10 @@
         "nickname": "TheShadowRoute02",
         "flags": [
           "Fast",
+          "Guard",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -62321,7 +62420,6 @@
         "flags": [
           "Exit",
           "Fast",
-          "Guard",
           "Running",
           "Stable",
           "V2Dir",
@@ -62368,7 +62466,7 @@
         ],
         "country": "nl",
         "country_name": "Netherlands",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2001:67c:e60:c0c:192:42:116:33"
       }
@@ -63475,6 +63573,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "us",
@@ -63752,6 +63851,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -64339,7 +64439,7 @@
         ],
         "country": "ch",
         "country_name": "Switzerland",
-        "running": false,
+        "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2603:c022:4:f301:5c08:1f3f:725e:8a1c"
       }
@@ -64489,6 +64589,7 @@
         "flags": [
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "us",
@@ -64681,6 +64782,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -64762,7 +64864,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -66480,7 +66584,6 @@
         "flags": [
           "Exit",
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -67066,7 +67169,6 @@
         "nickname": "univeralregg1",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -68567,7 +68669,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "Guard",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -69361,7 +69465,6 @@
         "nickname": "torbirdraven",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -70104,7 +70207,6 @@
         "nickname": "farthinder",
         "flags": [
           "Fast",
-          "Guard",
           "Running",
           "Stable",
           "V2Dir",
@@ -70144,6 +70246,7 @@
         "nickname": "forest31",
         "flags": [
           "Fast",
+          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -70574,7 +70677,6 @@
         "flags": [
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -70651,7 +70753,6 @@
         "nickname": "Superfly",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -71050,6 +71151,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -71327,6 +71429,7 @@
         "nickname": "MundoSinImpunidad",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -71341,7 +71444,7 @@
     },
     {
       "thing": [
-        "[2a03:4000:1c:555::11e8]:42977"
+        "[2a03:4000:1c:555::11e8]:41187"
       ],
       "type": "ip:port",
       "description": "Tor relay node (TorNode05).",
@@ -72013,7 +72116,7 @@
         ],
         "country": "hu",
         "country_name": "Hungary",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2a10:c800:1:9cc6::1"
       }
@@ -72813,44 +72916,6 @@
     },
     {
       "thing": [
-        "[2607:5300:205:200::aa65]:9001"
-      ],
-      "type": "ip:port",
-      "description": "Tor relay node (stocavps01).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "stocavps01",
-        "flags": [
-          "Running",
-          "Stable",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "ca",
-        "country_name": "Canada",
-        "running": true,
-        "verified_host_names": [
-          "vps-4aa589d1.vps.ovh.ca"
-        ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/2607:5300:205:200::aa65"
-      }
-    },
-    {
-      "thing": [
         "[2001:1b40:5700:9016::1]:9100"
       ],
       "type": "ip:port",
@@ -72926,6 +72991,45 @@
     },
     {
       "thing": [
+        "[2a01:239:2bc:e200::1]:9001"
+      ],
+      "type": "ip:port",
+      "description": "Tor relay node (0xdeadbeef).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "0xdeadbeef",
+        "flags": [
+          "Fast",
+          "Running",
+          "Stable",
+          "V2Dir",
+          "Valid"
+        ],
+        "country": "de",
+        "country_name": "Germany",
+        "running": true,
+        "verified_host_names": [
+          "ip85-215-136-64.pbiaas.com"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/2a01:239:2bc:e200::1"
+      }
+    },
+    {
+      "thing": [
         "[2001:41d0:701:1100::759c]:443"
       ],
       "type": "ip:port",
@@ -72992,6 +73096,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -73197,47 +73302,6 @@
         "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2001:41d0:701:1100::1e29"
-      }
-    },
-    {
-      "thing": [
-        "[2a01:a700:4644::4]:9001"
-      ],
-      "type": "ip:port",
-      "description": "Tor relay node (OrwellianNightmare).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "OrwellianNightmare",
-        "flags": [
-          "Fast",
-          "Guard",
-          "HSDir",
-          "Running",
-          "Stable",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "eu",
-        "country_name": "European Union",
-        "running": false,
-        "verified_host_names": [
-          "mail.uetrecht.me"
-        ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/2a01:a700:4644::4"
       }
     },
     {
@@ -74458,7 +74522,6 @@
         "nickname": "TiemanniteHGL04",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -74501,6 +74564,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "us",
@@ -74690,6 +74754,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -76192,6 +76257,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -76270,7 +76336,6 @@
         "nickname": "menhera100G4c",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -76989,6 +77054,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -77188,9 +77254,7 @@
         "country": "ua",
         "country_name": "Ukraine",
         "running": true,
-        "verified_host_names": [
-          "tor107.ip-connect.info"
-        ],
+        "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2001:67c:440:f887:194:147:140:107"
       }
     },
@@ -77262,6 +77326,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -77417,6 +77482,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "us",
@@ -77535,7 +77601,6 @@
         "nickname": "ScruffyRelay",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -78050,6 +78115,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -78522,7 +78588,6 @@
         "flags": [
           "Exit",
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -78838,6 +78903,7 @@
         "nickname": "Gabriel0GGR",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -79050,7 +79116,7 @@
     },
     {
       "thing": [
-        "[2a02:3100:a190:b900:4e52:62ff:fea9:96a6]:9001"
+        "[2a02:3100:a56e:b300:4e52:62ff:fea9:96a6]:9001"
       ],
       "type": "ip:port",
       "description": "Tor relay node (FutroS740Relay).",
@@ -79081,9 +79147,9 @@
         "country_name": "Germany",
         "running": true,
         "verified_host_names": [
-          "dynamic-077-007-077-244.77.7.pool.telefonica.de"
+          "dynamic-095-114-237-125.95.114.pool.telefonica.de"
         ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/2a02:3100:a190:b900:4e52:62ff:fea9:96a6"
+        "external_url": "https://metrics.torproject.org/rs.html#search/2a02:3100:a56e:b300:4e52:62ff:fea9:96a6"
       }
     },
     {
@@ -79512,6 +79578,7 @@
         "nickname": "darkHuginn",
         "flags": [
           "Fast",
+          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -79627,6 +79694,7 @@
         "nickname": "torminator",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -79909,6 +79977,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "us",
@@ -80218,7 +80287,6 @@
         "flags": [
           "BadExit",
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -80300,6 +80368,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -80733,7 +80802,6 @@
         "nickname": "dpraved1",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -80785,6 +80853,41 @@
         "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2620:18c:0:192::e0:197"
+      }
+    },
+    {
+      "thing": [
+        "[2a14:c380:1300:1b8::a]:9001"
+      ],
+      "type": "ip:port",
+      "description": "Tor relay node (trustmebro).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "trustmebro",
+        "flags": [
+          "Running",
+          "V2Dir",
+          "Valid"
+        ],
+        "country": "us",
+        "country_name": "United States of America",
+        "running": true,
+        "verified_host_names": null,
+        "external_url": "https://metrics.torproject.org/rs.html#search/2a14:c380:1300:1b8::a"
       }
     },
     {
@@ -81008,7 +81111,6 @@
         "flags": [
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -81016,7 +81118,7 @@
         ],
         "country": "nl",
         "country_name": "Netherlands",
-        "running": false,
+        "running": true,
         "verified_host_names": [
           "tor7.as215248.net"
         ],
@@ -82505,6 +82607,8 @@
         "nickname": "Anony",
         "flags": [
           "Fast",
+          "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -83144,6 +83248,7 @@
         "nickname": "menhera1d",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -83189,7 +83294,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": false,
+        "running": true,
         "verified_host_names": [
           "c-73-183-4-78.hsd1.pa.comcast.net"
         ],
@@ -83258,7 +83363,6 @@
         "nickname": "seeidideditit",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -83953,6 +84057,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -84471,7 +84576,7 @@
         ],
         "country": "de",
         "country_name": "Germany",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "ip87-106-173-70.pbiaas.com"
         ],
@@ -84561,7 +84666,7 @@
     },
     {
       "thing": [
-        "[2600:4040:a2bb:3700:2f92:35fe:ffa5:86c8]:9001"
+        "[2600:4040:a2bb:3700:6f0c:2cac:c67:b9f1]:9001"
       ],
       "type": "ip:port",
       "description": "Tor relay node (DogeRelay).",
@@ -84592,7 +84697,7 @@
         "country_name": "United States of America",
         "running": true,
         "verified_host_names": null,
-        "external_url": "https://metrics.torproject.org/rs.html#search/2600:4040:a2bb:3700:2f92:35fe:ffa5:86c8"
+        "external_url": "https://metrics.torproject.org/rs.html#search/2600:4040:a2bb:3700:6f0c:2cac:c67:b9f1"
       }
     },
     {
@@ -84955,7 +85060,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "tor-exit006.stormycloud.org"
         ],
@@ -85069,6 +85174,7 @@
         "nickname": "Frostmtts91856",
         "flags": [
           "Fast",
+          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -85748,7 +85854,7 @@
         ],
         "country": "hk",
         "country_name": "Hong Kong",
-        "running": false,
+        "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2a0b:4e07:1c02:1::1"
       }
@@ -86252,7 +86358,6 @@
         "flags": [
           "Fast",
           "Running",
-          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -86260,7 +86365,7 @@
         "country_name": "United Kingdom of Great Britain and Northern Ireland",
         "running": true,
         "verified_host_names": [
-          "host217-43-136-128.range217-43.btcentralplus.com"
+          "host86-171-13-219.range86-171.btcentralplus.com"
         ],
         "external_url": "https://metrics.torproject.org/rs.html#search/2a00:23c8:aff3:6201:be24:11ff:fef3:26ae"
       }
@@ -86381,7 +86486,7 @@
         ],
         "country": "fr",
         "country_name": "France",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2a10:4646:2ec::1ba"
       }
@@ -86689,6 +86794,7 @@
         "flags": [
           "Fast",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -87278,6 +87384,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "Guard",
           "Running",
           "Stable",
           "V2Dir",
@@ -87356,6 +87463,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -87944,7 +88052,6 @@
         "flags": [
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -87952,7 +88059,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2a13:c8c4:5a5::1"
       }
@@ -88223,7 +88330,6 @@
         "nickname": "sunao1222",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -88466,6 +88572,7 @@
       "meta": {
         "nickname": "debian13vm",
         "flags": [
+          "Fast",
           "Running",
           "Stable",
           "V2Dir",
@@ -89567,6 +89674,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -90096,7 +90204,7 @@
         ],
         "country": "fr",
         "country_name": "France",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "82-65-237-58.subs.proxad.net"
         ],
@@ -90283,7 +90391,6 @@
         "flags": [
           "Fast",
           "Running",
-          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -90907,7 +91014,7 @@
         ],
         "country": "de",
         "country_name": "Germany",
-        "running": false,
+        "running": true,
         "verified_host_names": [
           "ip212.227.224.245.pbiaas.com"
         ],
@@ -90981,7 +91088,10 @@
         "nickname": "TheShadowRoute14",
         "flags": [
           "Fast",
+          "Guard",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -91057,6 +91167,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -91376,7 +91487,6 @@
         "flags": [
           "Fast",
           "Running",
-          "Stable",
           "Valid"
         ],
         "country": "de",
@@ -92368,6 +92478,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -92914,7 +93025,9 @@
         "nickname": "when",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -93710,6 +93823,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -94266,7 +94380,6 @@
         "flags": [
           "Exit",
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -94381,6 +94494,7 @@
         "nickname": "pr0UdHater",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -94536,6 +94650,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -94866,7 +94981,7 @@
     },
     {
       "thing": [
-        "[2001:16e0:216:9000:4ecc:6aff:feb5:94c7]:48372"
+        "[2001:16e0:274:2400:4ecc:6aff:feb5:94c7]:48372"
       ],
       "type": "ip:port",
       "description": "Tor relay node (greatMiddleRelay).",
@@ -94899,7 +95014,7 @@
         "verified_host_names": [
           "80-209-195-68.hsi.r-kom.net"
         ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/2001:16e0:216:9000:4ecc:6aff:feb5:94c7"
+        "external_url": "https://metrics.torproject.org/rs.html#search/2001:16e0:274:2400:4ecc:6aff:feb5:94c7"
       }
     },
     {
@@ -95005,7 +95120,7 @@
         "flags": [
           "Fast",
           "Running",
-          "StaleDesc",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -95359,7 +95474,7 @@
         ],
         "country": "at",
         "country_name": "Austria",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2a03:c100:1005:600::23"
       }
@@ -95703,7 +95818,6 @@
         "nickname": "SaruTorUmidanuki",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -96109,6 +96223,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -97808,9 +97923,7 @@
         "country": "nl",
         "country_name": "Netherlands",
         "running": false,
-        "verified_host_names": [
-          "nl.tor-exit.org"
-        ],
+        "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2a14:c380:26:331::"
       }
     },
@@ -98118,7 +98231,6 @@
           "Exit",
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -98437,8 +98549,6 @@
       "meta": {
         "nickname": "noa",
         "flags": [
-          "Fast",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -99300,7 +99410,6 @@
         "flags": [
           "Exit",
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -99542,6 +99651,7 @@
         "nickname": "forest53",
         "flags": [
           "Fast",
+          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -99581,6 +99691,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -99825,6 +99936,7 @@
         "flags": [
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "de",
@@ -99978,6 +100090,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -100326,9 +100439,7 @@
         "nickname": "StarAppsTrenton",
         "flags": [
           "Fast",
-          "Guard",
           "Running",
-          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -101597,6 +101708,7 @@
         "nickname": "VelvetPhantom47",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -101788,6 +101900,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -102335,6 +102448,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -103088,6 +103202,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -103411,8 +103526,6 @@
         "nickname": "server69",
         "flags": [
           "Fast",
-          "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -103492,6 +103605,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -104003,6 +104117,7 @@
         "nickname": "MoneroRelay",
         "flags": [
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -104470,8 +104585,6 @@
       "meta": {
         "nickname": "cryzrelay03",
         "flags": [
-          "Fast",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -104749,6 +104862,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -104988,6 +105102,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -105120,42 +105235,6 @@
           "berlin01.tor-exit.artikel10.org"
         ],
         "external_url": "https://metrics.torproject.org/rs.html#search/2a0b:f4c2::8"
-      }
-    },
-    {
-      "thing": [
-        "[2604:a880:800:10::231b:c001]:9001"
-      ],
-      "type": "ip:port",
-      "description": "Tor relay node (godtfred).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "godtfred",
-        "flags": [
-          "Fast",
-          "Running",
-          "Stable",
-          "Valid"
-        ],
-        "country": "us",
-        "country_name": "United States of America",
-        "running": true,
-        "verified_host_names": null,
-        "external_url": "https://metrics.torproject.org/rs.html#search/2604:a880:800:10::231b:c001"
       }
     },
     {
@@ -105415,6 +105494,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -105656,11 +105736,12 @@
         "flags": [
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "de",
         "country_name": "Germany",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "v2202501173856306918.luckysrv.de"
         ],
@@ -106020,6 +106101,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -106220,7 +106302,6 @@
         "nickname": "server70",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -106453,6 +106534,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -106934,7 +107016,7 @@
         ],
         "country": "fi",
         "country_name": "Finland",
-        "running": false,
+        "running": true,
         "verified_host_names": [
           "box4.memcpy.io"
         ],
@@ -107390,7 +107472,6 @@
         "nickname": "cybr",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -107555,7 +107636,7 @@
         ],
         "country": "cl",
         "country_name": "Chile",
-        "running": false,
+        "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2803:29e0:12:ad14::1"
       }
@@ -108310,6 +108391,7 @@
         "nickname": "menhera2a",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -108424,6 +108506,7 @@
         "flags": [
           "Fast",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -108896,7 +108979,6 @@
         "nickname": "ShinobiMamori",
         "flags": [
           "Fast",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -110119,7 +110201,9 @@
         "nickname": "forest42",
         "flags": [
           "Fast",
+          "Guard",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -110333,7 +110417,7 @@
     },
     {
       "thing": [
-        "[2001:9e8:1a54:c700:0:dead:beef:cafe]:9001"
+        "[2001:9e8:1a64:9800:0:dead:beef:cafe]:9001"
       ],
       "type": "ip:port",
       "description": "Tor relay node (yeeehaawww).",
@@ -110364,9 +110448,9 @@
         "country_name": "Germany",
         "running": true,
         "verified_host_names": [
-          "i5C74EB05.versanet.de"
+          "i5C74E872.versanet.de"
         ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/2001:9e8:1a54:c700:0:dead:beef:cafe"
+        "external_url": "https://metrics.torproject.org/rs.html#search/2001:9e8:1a64:9800:0:dead:beef:cafe"
       }
     },
     {
@@ -110673,6 +110757,7 @@
         "nickname": "eurodice01",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -111114,6 +111199,7 @@
       "meta": {
         "nickname": "Torenklok",
         "flags": [
+          "Fast",
           "Running",
           "V2Dir",
           "Valid"
@@ -111301,7 +111387,6 @@
         "nickname": "critic4lz",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -111458,6 +111543,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -112921,7 +113007,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -113033,6 +113121,7 @@
       "meta": {
         "nickname": "psomip05",
         "flags": [
+          "Fast",
           "Running",
           "V2Dir",
           "Valid"
@@ -113476,16 +113565,13 @@
         "nickname": "Precious",
         "flags": [
           "Fast",
-          "Guard",
-          "HSDir",
           "Running",
-          "Stable",
           "V2Dir",
           "Valid"
         ],
         "country": "lv",
         "country_name": "Latvia",
-        "running": false,
+        "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2a02:7aa0:4000::252"
       }
@@ -113515,7 +113601,6 @@
         "nickname": "ARFExit2",
         "flags": [
           "Fast",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -113632,7 +113717,6 @@
         "nickname": "Smeerboel",
         "flags": [
           "Fast",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -113871,7 +113955,6 @@
         "nickname": "edgeviz",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -113954,7 +114037,6 @@
           "Exit",
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -114007,44 +114089,6 @@
         "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2602:f6f6:2:6c75::1"
-      }
-    },
-    {
-      "thing": [
-        "[2406:da1c:1a51:600:7e25:8777:6ed9:15a3]:9001"
-      ],
-      "type": "ip:port",
-      "description": "Tor relay node (AU02Charity).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "AU02Charity",
-        "flags": [
-          "Fast",
-          "Running",
-          "Stable",
-          "Valid"
-        ],
-        "country": "au",
-        "country_name": "Australia",
-        "running": false,
-        "verified_host_names": [
-          "ec2-3-27-181-153.ap-southeast-2.compute.amazonaws.com"
-        ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/2406:da1c:1a51:600:7e25:8777:6ed9:15a3"
       }
     },
     {
@@ -114152,6 +114196,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -114429,6 +114474,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -114523,6 +114569,41 @@
     },
     {
       "thing": [
+        "[2a10:f2c0:3513:203::1]:9001"
+      ],
+      "type": "ip:port",
+      "description": "Tor relay node (QuietMaple).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "QuietMaple",
+        "flags": [
+          "Running",
+          "V2Dir",
+          "Valid"
+        ],
+        "country": "fi",
+        "country_name": "Finland",
+        "running": true,
+        "verified_host_names": null,
+        "external_url": "https://metrics.torproject.org/rs.html#search/2a10:f2c0:3513:203::1"
+      }
+    },
+    {
+      "thing": [
         "[2606:c680:2000:30::6997:6ab6]:9000"
       ],
       "type": "ip:port",
@@ -114547,7 +114628,6 @@
         "flags": [
           "Exit",
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -115030,6 +115110,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -115068,6 +115149,7 @@
       "meta": {
         "nickname": "psomip02",
         "flags": [
+          "Fast",
           "Running",
           "V2Dir",
           "Valid"
@@ -115458,7 +115540,6 @@
         "nickname": "KavinRelay",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -116008,6 +116089,7 @@
         "nickname": "StarDreamNYC",
         "flags": [
           "Exit",
+          "Fast",
           "Running",
           "V2Dir",
           "Valid"
@@ -116051,7 +116133,7 @@
         ],
         "country": "de",
         "country_name": "Germany",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2603:c020:8015:3900::23"
       }
@@ -117423,6 +117505,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -117609,6 +117692,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -118116,7 +118200,6 @@
         "flags": [
           "Exit",
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -118391,6 +118474,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -118626,6 +118710,7 @@
         "flags": [
           "Fast",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -119385,6 +119470,7 @@
         "nickname": "puffeetor2",
         "flags": [
           "Fast",
+          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -119583,6 +119669,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -120135,7 +120222,6 @@
         "nickname": "Unnamed",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -120803,7 +120889,6 @@
         "flags": [
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -121004,7 +121089,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2606:c680:2000:2e::e35d:6f24"
       }
@@ -121786,7 +121871,9 @@
         "nickname": "NTH103R1",
         "flags": [
           "Fast",
+          "Guard",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -123053,7 +123140,6 @@
           "Fast",
           "Running",
           "Stable",
-          "V2Dir",
           "Valid"
         ],
         "country": "de",
@@ -123090,6 +123176,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -123604,7 +123691,6 @@
         "nickname": "ZAP01",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -123761,7 +123847,9 @@
         "nickname": "bigbrother23470",
         "flags": [
           "Fast",
+          "Guard",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -124384,6 +124472,7 @@
         "flags": [
           "Fast",
           "Running",
+          "StaleDesc",
           "V2Dir",
           "Valid"
         ],
@@ -124662,6 +124751,7 @@
       "meta": {
         "nickname": "psomip04",
         "flags": [
+          "Fast",
           "Running",
           "V2Dir",
           "Valid"
@@ -124816,6 +124906,7 @@
       "meta": {
         "nickname": "Tornado",
         "flags": [
+          "Fast",
           "Running",
           "V2Dir",
           "Valid"
@@ -124894,7 +124985,6 @@
       "meta": {
         "nickname": "RealityNews12",
         "flags": [
-          "Fast",
           "Running",
           "Stable",
           "V2Dir",
@@ -125025,7 +125115,7 @@
         ],
         "country": "de",
         "country_name": "Germany",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "v2202611421174567137.powersrv.de"
         ],
@@ -125375,7 +125465,6 @@
         "nickname": "nauzome",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -125655,7 +125744,7 @@
         ],
         "country": "de",
         "country_name": "Germany",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2a01:239:27c:a00::1"
       }
@@ -125881,7 +125970,10 @@
         "nickname": "TheShadowRoute19",
         "flags": [
           "Fast",
+          "Guard",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -126230,7 +126322,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -126319,6 +126413,45 @@
         "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2001:67c:e60:c0c:192:42:116:42"
+      }
+    },
+    {
+      "thing": [
+        "[2001:41d0:305:2100::89e]:443"
+      ],
+      "type": "ip:port",
+      "description": "Tor relay node (0xdeadbeef).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "0xdeadbeef",
+        "flags": [
+          "Exit",
+          "Fast",
+          "Running",
+          "V2Dir",
+          "Valid"
+        ],
+        "country": "fr",
+        "country_name": "France",
+        "running": true,
+        "verified_host_names": [
+          "vps-d897c6cd.vps.ovh.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/2001:41d0:305:2100::89e"
       }
     },
     {
@@ -128140,7 +128273,6 @@
         "nickname": "MeinContaboRelay",
         "flags": [
           "Fast",
-          "Guard",
           "Running",
           "Stable",
           "V2Dir",
@@ -128262,6 +128394,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -129180,7 +129313,6 @@
         "nickname": "ParadiseTorRelay8",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -129416,6 +129548,7 @@
         "flags": [
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "us",
@@ -129454,6 +129587,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -129493,6 +129627,8 @@
         "nickname": "NTH14R1",
         "flags": [
           "Fast",
+          "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -130015,6 +130151,7 @@
       "meta": {
         "nickname": "psomip01",
         "flags": [
+          "Fast",
           "Running",
           "V2Dir",
           "Valid"
@@ -130448,6 +130585,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -130720,6 +130858,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -131034,7 +131173,6 @@
         "flags": [
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -131042,7 +131180,7 @@
         ],
         "country": "es",
         "country_name": "Spain",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "ip213-165-93-177.pbiaas.com"
         ],
@@ -131283,7 +131421,7 @@
     },
     {
       "thing": [
-        "[2600:4040:a2bb:3700:27db:5993:8f9a:6e90]:9002"
+        "[2600:4040:a2bb:3700:c8dd:975a:38b6:bac2]:9002"
       ],
       "type": "ip:port",
       "description": "Tor relay node (DogeRelay2).",
@@ -131314,7 +131452,7 @@
         "country_name": "United States of America",
         "running": true,
         "verified_host_names": null,
-        "external_url": "https://metrics.torproject.org/rs.html#search/2600:4040:a2bb:3700:27db:5993:8f9a:6e90"
+        "external_url": "https://metrics.torproject.org/rs.html#search/2600:4040:a2bb:3700:c8dd:975a:38b6:bac2"
       }
     },
     {
@@ -133041,7 +133179,6 @@
         "nickname": "forest59",
         "flags": [
           "Fast",
-          "Guard",
           "Running",
           "Stable",
           "V2Dir",
@@ -133547,6 +133684,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -134224,6 +134362,7 @@
         "nickname": "JohnFilch123",
         "flags": [
           "Fast",
+          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -135488,6 +135627,7 @@
           "Fast",
           "Running",
           "Stable",
+          "StaleDesc",
           "V2Dir",
           "Valid"
         ],
@@ -136511,6 +136651,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -136827,7 +136968,7 @@
         ],
         "country": "de",
         "country_name": "Germany",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "v2202611421174567138.luckysrv.de"
         ],
@@ -136901,7 +137042,6 @@
         "nickname": "RelayGeek11",
         "flags": [
           "Fast",
-          "Guard",
           "Running",
           "Stable",
           "V2Dir",
@@ -136980,10 +137120,7 @@
         "nickname": "strawberryCake",
         "flags": [
           "Fast",
-          "Guard",
-          "HSDir",
           "Running",
-          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -136991,7 +137128,7 @@
         "country_name": "Poland",
         "running": true,
         "verified_host_names": [
-          "83.10.228.68.ipv4.supernova.orange.pl"
+          "83.27.165.36.ipv4.supernova.orange.pl"
         ],
         "external_url": "https://metrics.torproject.org/rs.html#search/2a01:111f:4411:2300::103"
       }
@@ -138398,6 +138535,7 @@
           "Fast",
           "Running",
           "Stable",
+          "StaleDesc",
           "V2Dir",
           "Valid"
         ],
@@ -138475,6 +138613,7 @@
         "nickname": "Timis",
         "flags": [
           "Fast",
+          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -139397,6 +139536,7 @@
         "nickname": "inhonourofecho",
         "flags": [
           "Fast",
+          "Guard",
           "Running",
           "Stable",
           "V2Dir",
@@ -139436,7 +139576,6 @@
         "nickname": "TorMsgqIO",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -139715,7 +139854,7 @@
         ],
         "country": "ie",
         "country_name": "Ireland",
-        "running": false,
+        "running": true,
         "verified_host_names": [
           "vm-1806.lnvps.cloud"
         ],
@@ -140036,45 +140175,6 @@
           "ams10.torexit.nl"
         ],
         "external_url": "https://metrics.torproject.org/rs.html#search/2a09:61c0::30"
-      }
-    },
-    {
-      "thing": [
-        "[2001:41d0:701:1100::264d]:443"
-      ],
-      "type": "ip:port",
-      "description": "Tor relay node (YeJunPeacemist).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "YeJunPeacemist",
-        "flags": [
-          "Fast",
-          "Guard",
-          "HSDir",
-          "Running",
-          "Stable",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "de",
-        "country_name": "Germany",
-        "running": false,
-        "verified_host_names": null,
-        "external_url": "https://metrics.torproject.org/rs.html#search/2001:41d0:701:1100::264d"
       }
     },
     {
@@ -140455,7 +140555,6 @@
         "flags": [
           "Exit",
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -140495,6 +140594,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -140533,7 +140633,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -140918,6 +141020,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -141642,46 +141745,6 @@
     },
     {
       "thing": [
-        "[2607:9000:100:206:bc93:e512:e8f2:50a6]:56894"
-      ],
-      "type": "ip:port",
-      "description": "Tor relay node (meowdy).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "meowdy",
-        "flags": [
-          "Fast",
-          "HSDir",
-          "Running",
-          "Stable",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "us",
-        "country_name": "United States of America",
-        "running": false,
-        "verified_host_names": [
-          "static-68-235-38-3.cust.tzulo.com"
-        ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/2607:9000:100:206:bc93:e512:e8f2:50a6"
-      }
-    },
-    {
-      "thing": [
         "[2a01:4f9:4a:2e4e::2]:443"
       ],
       "type": "ip:port",
@@ -141746,7 +141809,6 @@
         "nickname": "forest22",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -142066,7 +142128,6 @@
         "flags": [
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -142592,7 +142653,10 @@
         "nickname": "fluffypancakes002ca",
         "flags": [
           "Fast",
+          "Guard",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -143060,6 +143124,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -143802,9 +143867,7 @@
         "nickname": "GermanCraft32",
         "flags": [
           "Fast",
-          "Guard",
           "Running",
-          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -143842,7 +143905,9 @@
         "nickname": "NTH135R1",
         "flags": [
           "Fast",
+          "Guard",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -144854,6 +144919,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -146365,6 +146431,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -146488,7 +146555,9 @@
         "nickname": "Victorem",
         "flags": [
           "Fast",
+          "Guard",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -148074,7 +148143,6 @@
         "flags": [
           "Exit",
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -148281,7 +148349,7 @@
         ],
         "country": "es",
         "country_name": "Spain",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2001:ba0:215:f000::20"
       }
@@ -148910,6 +148978,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -149218,7 +149287,6 @@
         "nickname": "sahil",
         "flags": [
           "Fast",
-          "Guard",
           "Running",
           "Stable",
           "V2Dir",
@@ -149336,6 +149404,7 @@
         "flags": [
           "Fast",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -150311,6 +150380,7 @@
         "nickname": "centorLyon",
         "flags": [
           "Fast",
+          "Guard",
           "Running",
           "Stable",
           "V2Dir",
@@ -150628,6 +150698,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -150742,7 +150813,6 @@
         "nickname": "yamamotor3",
         "flags": [
           "Fast",
-          "Guard",
           "Running",
           "Stable",
           "V2Dir",
@@ -150987,6 +151057,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -151100,7 +151171,10 @@
         "nickname": "MoreDrunkenOyster",
         "flags": [
           "Fast",
+          "Guard",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -151736,6 +151810,7 @@
         "nickname": "chickenfox",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -151980,7 +152055,7 @@
         ],
         "country": "at",
         "country_name": "Austria",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2a03:c100:1005:600::23"
       }
@@ -152539,7 +152614,7 @@
         ],
         "country": "de",
         "country_name": "Germany",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "this-is-a-tor-node---10.artikel5ev.de"
         ],
@@ -152769,6 +152844,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "ro",
@@ -152847,7 +152923,6 @@
         "nickname": "TiemanniteHGL02",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -153522,7 +153597,6 @@
         "flags": [
           "Exit",
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -153832,6 +153906,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -154383,6 +154458,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "Guard",
           "Running",
           "Stable",
           "V2Dir",
@@ -155562,7 +155638,6 @@
         "nickname": "FacadeAliceBob",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -155763,6 +155838,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -155879,7 +155955,6 @@
         "nickname": "Unnamed",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -156275,7 +156350,6 @@
         "nickname": "hellowebtun6",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -156858,6 +156932,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -157020,7 +157095,7 @@
         "nickname": "menhera100G1a",
         "flags": [
           "Fast",
-          "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -157060,7 +157135,6 @@
         "nickname": "ParadiseTorRelay7",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -157333,6 +157407,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -157972,6 +158047,7 @@
         "flags": [
           "Fast",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -158480,6 +158556,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -158822,6 +158899,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -159453,6 +159531,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -159493,6 +159572,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -159925,7 +160005,6 @@
         "nickname": "Faleidasflores",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -160043,8 +160122,6 @@
       "meta": {
         "nickname": "bitplane",
         "flags": [
-          "Fast",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -160121,7 +160198,6 @@
           "Fast",
           "Running",
           "Stable",
-          "StaleDesc",
           "V2Dir",
           "Valid"
         ],
@@ -160824,7 +160900,6 @@
         "nickname": "jorcanada2",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -160833,7 +160908,7 @@
         ],
         "country": "ca",
         "country_name": "Canada",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "vps-352e81d5.vps.ovh.ca"
         ],
@@ -161743,7 +161818,7 @@
         ],
         "country": "bd",
         "country_name": "Bangladesh",
-        "running": false,
+        "running": true,
         "verified_host_names": [
           "bd.oloke.xyz"
         ],
@@ -162409,6 +162484,7 @@
         "nickname": "japan",
         "flags": [
           "Exit",
+          "Fast",
           "Running",
           "Valid"
         ],
@@ -162994,7 +163070,6 @@
         "nickname": "turtleman",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -163845,6 +163920,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -164118,7 +164194,9 @@
         "nickname": "opensky",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -164786,6 +164864,7 @@
       "meta": {
         "nickname": "Torchon",
         "flags": [
+          "Fast",
           "Running",
           "V2Dir",
           "Valid"
@@ -164909,7 +164988,7 @@
         ],
         "country": "gb",
         "country_name": "United Kingdom of Great Britain and Northern Ireland",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2001:470:1f1c:149::2"
       }
@@ -165056,6 +165135,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -165260,42 +165340,6 @@
         "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2a03:4000:66:15:18a0:6bff:fe90:3147"
-      }
-    },
-    {
-      "thing": [
-        "[2a0c:b641:3a1:1004::3eb]:443"
-      ],
-      "type": "ip:port",
-      "description": "Tor relay node (NoProsperity).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "NoProsperity",
-        "flags": [
-          "Fast",
-          "Running",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "in",
-        "country_name": "India",
-        "running": false,
-        "verified_host_names": null,
-        "external_url": "https://metrics.torproject.org/rs.html#search/2a0c:b641:3a1:1004::3eb"
       }
     },
     {
@@ -165665,7 +165709,7 @@
         "nickname": "menhera100G3b",
         "flags": [
           "Fast",
-          "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -165748,6 +165792,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -165788,7 +165833,6 @@
         "flags": [
           "Exit",
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -165864,7 +165908,6 @@
         "nickname": "BSDrelay10",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -166022,7 +166065,6 @@
         "nickname": "defconrelay13",
         "flags": [
           "Fast",
-          "Guard",
           "Running",
           "Stable",
           "V2Dir",
@@ -166936,7 +166978,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": false,
+        "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2607:9d00:2000:39::5c"
       }
@@ -167005,7 +167047,6 @@
         "nickname": "Lukaschenko",
         "flags": [
           "Fast",
-          "Guard",
           "Running",
           "Stable",
           "V2Dir",
@@ -167090,7 +167131,7 @@
         ],
         "country": "fi",
         "country_name": "Finland",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "static.210.0.109.65.clients.your-server.de"
         ],
@@ -167246,6 +167287,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -167330,9 +167372,9 @@
         ],
         "country": "pl",
         "country_name": "Poland",
-        "running": true,
+        "running": false,
         "verified_host_names": [
-          "apn-46-77-88-239.dynamic.gprs.plus.pl"
+          "78-9-235-62.static.inetia.pl"
         ],
         "external_url": "https://metrics.torproject.org/rs.html#search/2001:470:71:11e:f76a:e6aa:ab0d:7b4d"
       }
@@ -167600,6 +167642,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -167847,6 +167890,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "us",
@@ -168463,16 +168507,13 @@
         "nickname": "breaker39",
         "flags": [
           "Fast",
-          "Guard",
-          "HSDir",
           "Running",
-          "Stable",
           "V2Dir",
           "Valid"
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": false,
+        "running": true,
         "verified_host_names": [
           "shingle.duckdns.org"
         ],
@@ -168518,6 +168559,43 @@
           "ov-57d458.infomaniak.ch"
         ],
         "external_url": "https://metrics.torproject.org/rs.html#search/2001:1600:13:101::1096"
+      }
+    },
+    {
+      "thing": [
+        "[2a00:da00:f405:ba00::1]:9001"
+      ],
+      "type": "ip:port",
+      "description": "Tor relay node (uraniumknight).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "uraniumknight",
+        "flags": [
+          "Running",
+          "V2Dir",
+          "Valid"
+        ],
+        "country": "gb",
+        "country_name": "United Kingdom of Great Britain and Northern Ireland",
+        "running": true,
+        "verified_host_names": [
+          "ip87-106-102-10.pbiaas.com"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/2a00:da00:f405:ba00::1"
       }
     },
     {
@@ -169488,6 +169566,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -169882,7 +169961,6 @@
         "nickname": "thecornersporerelay",
         "flags": [
           "Fast",
-          "Guard",
           "Running",
           "Stable",
           "V2Dir",
@@ -170083,6 +170161,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -170865,7 +170944,6 @@
           "Exit",
           "Fast",
           "Running",
-          "Stable",
           "Valid"
         ],
         "country": "ro",
@@ -171093,7 +171171,6 @@
         "nickname": "RelayGeek16",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -171292,7 +171369,6 @@
         "flags": [
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -171914,7 +171990,6 @@
       "meta": {
         "nickname": "RealityNews",
         "flags": [
-          "Fast",
           "Running",
           "Stable",
           "V2Dir",
@@ -173297,18 +173372,14 @@
         "nickname": "ifsnodede03",
         "flags": [
           "Fast",
-          "Guard",
           "Running",
-          "Stable",
           "V2Dir",
           "Valid"
         ],
         "country": "de",
         "country_name": "Germany",
         "running": true,
-        "verified_host_names": [
-          "v2202606200408473777.nicesrv.de"
-        ],
+        "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2a03:4000:46:c7a:68d3:faff:fe26:59fb"
       }
     },
@@ -173615,6 +173686,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "ro",
@@ -174262,6 +174334,43 @@
     },
     {
       "thing": [
+        "[2a03:4000:1d:a5b:9498:9dff:fee1:39ca]:9001"
+      ],
+      "type": "ip:port",
+      "description": "Tor relay node (0pesticideRightWing).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "0pesticideRightWing",
+        "flags": [
+          "Running",
+          "V2Dir",
+          "Valid"
+        ],
+        "country": "de",
+        "country_name": "Germany",
+        "running": true,
+        "verified_host_names": [
+          "v2202609420441523459.supersrv.de"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/2a03:4000:1d:a5b:9498:9dff:fee1:39ca"
+      }
+    },
+    {
+      "thing": [
         "[2a00:da00:1800:19f::1]:9001"
       ],
       "type": "ip:port",
@@ -174640,6 +174749,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -174718,6 +174828,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "us",
@@ -175600,7 +175711,6 @@
         "flags": [
           "Fast",
           "Running",
-          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -176111,6 +176221,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -176263,6 +176374,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -176778,6 +176890,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -177789,6 +177902,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "us",
@@ -178257,6 +178371,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -178543,6 +178658,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -178709,45 +178825,6 @@
           "tor01.zencurity.com"
         ],
         "external_url": "https://metrics.torproject.org/rs.html#search/2a06:d380:0:103::62"
-      }
-    },
-    {
-      "thing": [
-        "[2600:3c03::f03c:91ff:fe16:8f3e]:9001"
-      ],
-      "type": "ip:port",
-      "description": "Tor relay node (thinkindifferent).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "thinkindifferent",
-        "flags": [
-          "Fast",
-          "Running",
-          "Stable",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "us",
-        "country_name": "United States of America",
-        "running": true,
-        "verified_host_names": [
-          "thinkindifferent.net"
-        ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/2600:3c03::f03c:91ff:fe16:8f3e"
       }
     },
     {
@@ -178979,6 +179056,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -179144,7 +179222,7 @@
         ],
         "country": "cl",
         "country_name": "Chile",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "cl-relay.brokenbotnet.com"
         ],
@@ -179907,41 +179985,6 @@
     },
     {
       "thing": [
-        "[2602:f41c:0:40e::1]:9001"
-      ],
-      "type": "ip:port",
-      "description": "Tor relay node (ObsidianMiddle).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "ObsidianMiddle",
-        "flags": [
-          "Running",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "ca",
-        "country_name": "Canada",
-        "running": false,
-        "verified_host_names": null,
-        "external_url": "https://metrics.torproject.org/rs.html#search/2602:f41c:0:40e::1"
-      }
-    },
-    {
-      "thing": [
         "[2620:7:6003::ffff:c759:e650]:85"
       ],
       "type": "ip:port",
@@ -180007,7 +180050,6 @@
         "nickname": "DemonsysSEA",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -180887,45 +180929,6 @@
     },
     {
       "thing": [
-        "[2602:f977:800:0:e076:63ff:fe06:2d0a]:9001"
-      ],
-      "type": "ip:port",
-      "description": "Tor relay node (Unnamed).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "Unnamed",
-        "flags": [
-          "Fast",
-          "Running",
-          "Stable",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "us",
-        "country_name": "United States of America",
-        "running": false,
-        "verified_host_names": [
-          "0.cfm.yers.net"
-        ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/2602:f977:800:0:e076:63ff:fe06:2d0a"
-      }
-    },
-    {
-      "thing": [
         "[2620:7:6003::155]:84"
       ],
       "type": "ip:port",
@@ -180991,7 +180994,6 @@
         "nickname": "FlashBear",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -181432,6 +181434,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -181672,8 +181675,8 @@
       "meta": {
         "nickname": "vmi3811431",
         "flags": [
-          "Fast",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -181871,6 +181874,7 @@
         "nickname": "menhera1c",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -181959,9 +181963,7 @@
         "country": "ua",
         "country_name": "Ukraine",
         "running": true,
-        "verified_host_names": [
-          "tor107.ip-connect.info"
-        ],
+        "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2001:67c:440:f887:194:147:140:107"
       }
     },
@@ -182211,7 +182213,7 @@
     },
     {
       "thing": [
-        "[2001:5a8:601:17::19:249d]:9001"
+        "[2001:5a8:601:17::19:37ae]:9001"
       ],
       "type": "ip:port",
       "description": "Tor relay node (ARFExit1).",
@@ -182235,9 +182237,7 @@
         "flags": [
           "Exit",
           "Fast",
-          "Guard",
           "Running",
-          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -182247,7 +182247,7 @@
         "verified_host_names": [
           "142-254-112-221.fiber.dynamic.sonic.net"
         ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/2001:5a8:601:17::19:249d"
+        "external_url": "https://metrics.torproject.org/rs.html#search/2001:5a8:601:17::19:37ae"
       }
     },
     {
@@ -184621,7 +184621,6 @@
         "nickname": "slarty2",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -184860,6 +184859,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -185336,7 +185336,7 @@
         ],
         "country": "fi",
         "country_name": "Finland",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "static.217.0.21.65.clients.your-server.de"
         ],
@@ -186006,13 +186006,16 @@
         "nickname": "Precious2",
         "flags": [
           "Fast",
+          "Guard",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
         "country": "se",
         "country_name": "Sweden",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2a02:7aa0:5000::159"
       }
@@ -186353,7 +186356,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -186551,6 +186556,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -187508,6 +187514,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "us",
@@ -187735,15 +187742,13 @@
         "nickname": "letsdoitUS",
         "flags": [
           "Fast",
-          "HSDir",
           "Running",
-          "Stable",
           "V2Dir",
           "Valid"
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": false,
+        "running": true,
         "verified_host_names": [
           "ip74-208-189-124.pbiaas.com"
         ],
@@ -188751,6 +188756,42 @@
     },
     {
       "thing": [
+        "[2603:c020:4010:467e:26a5:c200:1675:190e]:443"
+      ],
+      "type": "ip:port",
+      "description": "Tor relay node (lavabit).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "lavabit",
+        "flags": [
+          "Fast",
+          "Running",
+          "V2Dir",
+          "Valid"
+        ],
+        "country": "us",
+        "country_name": "United States of America",
+        "running": true,
+        "verified_host_names": null,
+        "external_url": "https://metrics.torproject.org/rs.html#search/2603:c020:4010:467e:26a5:c200:1675:190e"
+      }
+    },
+    {
+      "thing": [
         "[2620:18c:0:192::e0:179]:443"
       ],
       "type": "ip:port",
@@ -189209,6 +189250,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -189248,10 +189290,7 @@
         "nickname": "Unnamed",
         "flags": [
           "Fast",
-          "Guard",
-          "HSDir",
           "Running",
-          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -189536,9 +189575,7 @@
         "country": "ua",
         "country_name": "Ukraine",
         "running": true,
-        "verified_host_names": [
-          "tor107.ip-connect.info"
-        ],
+        "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2001:67c:440:f887:194:147:140:107"
       }
     },
@@ -190290,6 +190327,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -190368,7 +190406,6 @@
         "flags": [
           "Exit",
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -190566,6 +190603,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -190921,6 +190959,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -190967,7 +191006,7 @@
         ],
         "country": "at",
         "country_name": "Austria",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2a03:c100:1005:600::23"
       }
@@ -192464,7 +192503,6 @@
         "nickname": "TiemanniteHGL06",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -192876,7 +192914,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "vps-2276b6c4.vps.ovh.us"
         ],
@@ -193068,6 +193106,7 @@
         "nickname": "JohnFilch123",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -193624,6 +193663,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -193779,6 +193819,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -194369,6 +194410,7 @@
         "nickname": "Loki",
         "flags": [
           "Exit",
+          "Fast",
           "Running",
           "V2Dir",
           "Valid"
@@ -195823,6 +195865,7 @@
         "flags": [
           "Fast",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -195934,8 +195977,6 @@
         "nickname": "Unnamed",
         "flags": [
           "Fast",
-          "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -195943,7 +195984,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": false,
+        "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2604:2dc0:101:100::e62"
       }
@@ -196211,7 +196252,6 @@
         "flags": [
           "Exit",
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -196249,7 +196289,6 @@
       "meta": {
         "nickname": "RealityNews9",
         "flags": [
-          "Fast",
           "Running",
           "Stable",
           "V2Dir",
@@ -196366,7 +196405,6 @@
         "nickname": "hashy1111",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -197612,7 +197650,6 @@
       "meta": {
         "nickname": "MaxRelay47",
         "flags": [
-          "Fast",
           "Running",
           "Stable",
           "V2Dir",
@@ -197737,7 +197774,7 @@
         ],
         "country": "ua",
         "country_name": "Ukraine",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2001:67c:440:f887:194:147:140:101"
       }
@@ -198673,6 +198710,7 @@
         "flags": [
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "us",
@@ -198862,6 +198900,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -199094,6 +199133,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -199174,6 +199214,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -200638,6 +200679,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -201149,6 +201191,7 @@
         "nickname": "InVinoVeritas6",
         "flags": [
           "Fast",
+          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -201514,7 +201557,7 @@
         ],
         "country": "fr",
         "country_name": "France",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "oligarch.ge"
         ],
@@ -202168,7 +202211,6 @@
         "flags": [
           "Fast",
           "Running",
-          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -202364,6 +202406,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -203222,7 +203265,6 @@
         "flags": [
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -203230,7 +203272,7 @@
         ],
         "country": "ch",
         "country_name": "Switzerland",
-        "running": false,
+        "running": true,
         "verified_host_names": [
           "ov-e39329.infomaniak.ch"
         ],
@@ -203500,6 +203542,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -203736,6 +203779,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -203775,6 +203819,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -204204,7 +204249,6 @@
         "nickname": "AdlerSRG",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -204250,7 +204294,7 @@
         ],
         "country": "de",
         "country_name": "Germany",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "static.89.61.235.167.clients.your-server.de"
         ],
@@ -204410,7 +204454,7 @@
         ],
         "country": "de",
         "country_name": "Germany",
-        "running": false,
+        "running": true,
         "verified_host_names": [
           "static.162.227.130.94.clients.your-server.de"
         ],
@@ -205467,7 +205511,6 @@
         "nickname": "undevfineR01",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -205545,6 +205588,7 @@
         "nickname": "menhera2d",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -205774,7 +205818,10 @@
         "nickname": "SecretDropNL2",
         "flags": [
           "Fast",
+          "Guard",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -206018,7 +206065,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2602:f6f6:2:597e::1"
       }
@@ -206435,8 +206482,6 @@
         "nickname": "Unnamed",
         "flags": [
           "Fast",
-          "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -207973,6 +208018,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -208929,7 +208975,6 @@
       "meta": {
         "nickname": "chinstrap",
         "flags": [
-          "Fast",
           "Running",
           "Stable",
           "Valid"
@@ -209115,6 +209160,7 @@
         "nickname": "nickedname",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -210415,7 +210461,6 @@
         "nickname": "AlmatyRelay",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -210938,7 +210983,7 @@
         ],
         "country": "de",
         "country_name": "Germany",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "v2202609420441523459.supersrv.de"
         ],
@@ -211168,7 +211213,6 @@
         "flags": [
           "Exit",
           "Fast",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -211754,6 +211798,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -211799,7 +211844,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "nyc1.daylily.network"
         ],
@@ -212801,6 +212846,44 @@
           "v220241279589301770.quicksrv.de"
         ],
         "external_url": "https://metrics.torproject.org/rs.html#search/2a03:4000:33:255:2895:5dff:fe24:437d"
+      }
+    },
+    {
+      "thing": [
+        "[2001:16b8:a72b:8d10:216:3eff:fe46:85f5]:9001"
+      ],
+      "type": "ip:port",
+      "description": "Tor relay node (Unnamed).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "Unnamed",
+        "flags": [
+          "Fast",
+          "Running",
+          "V2Dir",
+          "Valid"
+        ],
+        "country": "de",
+        "country_name": "Germany",
+        "running": true,
+        "verified_host_names": [
+          "i59F7037B.versanet.de"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/2001:16b8:a72b:8d10:216:3eff:fe46:85f5"
       }
     },
     {
@@ -213879,7 +213962,6 @@
         "nickname": "RelayGeek19",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -214155,6 +214237,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -214912,46 +214995,6 @@
     },
     {
       "thing": [
-        "[2001:bc8:1201:54:ca1f:66ff:fec9:239]:9001"
-      ],
-      "type": "ip:port",
-      "description": "Tor relay node (cyberbits).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "cyberbits",
-        "flags": [
-          "Fast",
-          "Guard",
-          "Running",
-          "Stable",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "fr",
-        "country_name": "France",
-        "running": true,
-        "verified_host_names": [
-          "hope.cyberbits.eu"
-        ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/2001:bc8:1201:54:ca1f:66ff:fec9:239"
-      }
-    },
-    {
-      "thing": [
         "[2620:7:6003::165]:81"
       ],
       "type": "ip:port",
@@ -215366,6 +215409,7 @@
         "nickname": "bwanzie",
         "flags": [
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -215839,6 +215883,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -216679,6 +216724,7 @@
         "flags": [
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -217276,7 +217322,7 @@
         ],
         "country": "de",
         "country_name": "Germany",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "relay-01.torproject.org"
         ],
@@ -218427,7 +218473,6 @@
           "HSDir",
           "Running",
           "Stable",
-          "StaleDesc",
           "V2Dir",
           "Valid"
         ],
@@ -218753,7 +218798,7 @@
         ],
         "country": "nz",
         "country_name": "New Zealand",
-        "running": false,
+        "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2406:1e00:9002:102::5180"
       }
@@ -218907,6 +218952,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -219111,47 +219157,6 @@
         "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2a0b:f4c2:1::189"
-      }
-    },
-    {
-      "thing": [
-        "[2a03:4000:67:11a:48e6:ddff:fe82:4760]:9001"
-      ],
-      "type": "ip:port",
-      "description": "Tor relay node (LongLiveTheOnion).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "LongLiveTheOnion",
-        "flags": [
-          "Fast",
-          "Guard",
-          "HSDir",
-          "Running",
-          "Stable",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "de",
-        "country_name": "Germany",
-        "running": true,
-        "verified_host_names": [
-          "mail.z0py.de"
-        ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/2a03:4000:67:11a:48e6:ddff:fe82:4760"
       }
     },
     {
@@ -219575,6 +219580,7 @@
           "HSDir",
           "Running",
           "Stable",
+          "StaleDesc",
           "V2Dir",
           "Valid"
         ],
@@ -219774,13 +219780,12 @@
         "flags": [
           "Fast",
           "Running",
-          "Stable",
           "V2Dir",
           "Valid"
         ],
         "country": "at",
         "country_name": "Austria",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/2a03:c100:1005:600::23"
       }
@@ -220264,7 +220269,9 @@
         "country": "pl",
         "country_name": "Poland",
         "running": true,
-        "verified_host_names": null,
+        "verified_host_names": [
+          "etam-software.eu"
+        ],
         "external_url": "https://metrics.torproject.org/rs.html#search/2001:41d0:602:3d9e::1"
       }
     },
@@ -220890,7 +220897,6 @@
         "nickname": "PyotrTorpotkinOne",
         "flags": [
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -221437,7 +221443,6 @@
         "flags": [
           "Exit",
           "Fast",
-          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -221559,6 +221564,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -221888,6 +221894,47 @@
           "tor-exit-anonymizer.appliedprivacy.net"
         ],
         "external_url": "https://metrics.torproject.org/rs.html#search/2a03:e600:100::14"
+      }
+    },
+    {
+      "thing": [
+        "[2a01:cb1d:80fe:1c00:bb2c:d63f:784d:5625]:7088"
+      ],
+      "type": "ip:port",
+      "description": "Tor relay node (AbsoluteCinema).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "AbsoluteCinema",
+        "flags": [
+          "Fast",
+          "Guard",
+          "HSDir",
+          "Running",
+          "Stable",
+          "V2Dir",
+          "Valid"
+        ],
+        "country": "fr",
+        "country_name": "France",
+        "running": true,
+        "verified_host_names": [
+          "alille-655-1-177-54.w90-1.abo.wanadoo.fr"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/2a01:cb1d:80fe:1c00:bb2c:d63f:784d:5625"
       }
     },
     {
