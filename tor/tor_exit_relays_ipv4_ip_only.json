@@ -1,6 +1,6 @@
 {
   "name": "Tor Exit Relays IPv4 IP-Only",
-  "last_updated": "2026-12-30T12:36:38.794792",
+  "last_updated": "2026-12-31T12:54:46.468874",
   "original_project": "https://onionoo.torproject.org/details",
   "changes": "Fetched Onionoo relay feed and converted to standardized format.",
   "things": [
@@ -1708,7 +1708,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/23.134.76.164"
       }
@@ -3542,6 +3542,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -3705,7 +3706,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -4639,7 +4642,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -5855,13 +5860,14 @@
         "nickname": "scolasticoExit",
         "flags": [
           "Exit",
+          "Fast",
           "Running",
           "V2Dir",
           "Valid"
         ],
         "country": "de",
         "country_name": "Germany",
-        "running": false,
+        "running": true,
         "verified_host_names": [
           "postal.scolasti.co"
         ],
@@ -6307,6 +6313,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -7455,8 +7462,6 @@
         "flags": [
           "Exit",
           "Fast",
-          "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -7464,7 +7469,7 @@
         ],
         "country": "ch",
         "country_name": "Switzerland",
-        "running": false,
+        "running": true,
         "verified_host_names": [
           "tor-exit-hermes.greektor.net"
         ],
@@ -8024,47 +8029,6 @@
     },
     {
       "thing": [
-        "81.90.116.150"
-      ],
-      "type": "ip-only",
-      "description": "Tor relay node (oldInJoke).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "oldInJoke",
-        "flags": [
-          "Exit",
-          "Fast",
-          "HSDir",
-          "Running",
-          "Stable",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "ee",
-        "country_name": "Estonia",
-        "running": false,
-        "verified_host_names": [
-          "81-90-116-150.ip.elisa.ee"
-        ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/81.90.116.150"
-      }
-    },
-    {
-      "thing": [
         "103.17.153.226"
       ],
       "type": "ip-only",
@@ -8179,7 +8143,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/147.90.234.213"
       }
@@ -8502,6 +8466,43 @@
     },
     {
       "thing": [
+        "45.84.107.182"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket02i0).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket02i0",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-02.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.182"
+      }
+    },
+    {
+      "thing": [
         "109.70.100.9"
       ],
       "type": "ip-only",
@@ -8818,42 +8819,6 @@
     },
     {
       "thing": [
-        "101.185.64.3"
-      ],
-      "type": "ip-only",
-      "description": "Tor relay node (ADLRelay).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "ADLRelay",
-        "flags": [
-          "Exit",
-          "Running",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "au",
-        "country_name": "Australia",
-        "running": true,
-        "verified_host_names": null,
-        "external_url": "https://metrics.torproject.org/rs.html#search/101.185.64.3"
-      }
-    },
-    {
-      "thing": [
         "185.220.101.4"
       ],
       "type": "ip-only",
@@ -9043,7 +9008,6 @@
           "Exit",
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -11404,7 +11368,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/147.90.234.214"
       }
@@ -14796,7 +14760,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -18602,6 +18568,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -18858,6 +18825,43 @@
         "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/185.241.208.66"
+      }
+    },
+    {
+      "thing": [
+        "45.84.107.198"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket01i5).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket01i5",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-01.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.198"
       }
     },
     {
@@ -19137,47 +19141,6 @@
         "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/147.90.235.226"
-      }
-    },
-    {
-      "thing": [
-        "185.100.87.174"
-      ],
-      "type": "ip-only",
-      "description": "Tor relay node (flokinet1n7).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "flokinet1n7",
-        "flags": [
-          "Exit",
-          "Fast",
-          "HSDir",
-          "Running",
-          "Stable",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "ro",
-        "country_name": "Romania",
-        "running": false,
-        "verified_host_names": [
-          "torexit1.flokinet.net"
-        ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/185.100.87.174"
       }
     },
     {
@@ -21007,7 +20970,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -21318,6 +21283,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -23706,7 +23672,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -25164,43 +25132,6 @@
     },
     {
       "thing": [
-        "185.100.87.42"
-      ],
-      "type": "ip-only",
-      "description": "Tor relay node (flokinet1n10).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "flokinet1n10",
-        "flags": [
-          "Exit",
-          "Fast",
-          "Running",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "ro",
-        "country_name": "Romania",
-        "running": false,
-        "verified_host_names": null,
-        "external_url": "https://metrics.torproject.org/rs.html#search/185.100.87.42"
-      }
-    },
-    {
-      "thing": [
         "147.90.235.227"
       ],
       "type": "ip-only",
@@ -25713,7 +25644,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": false,
+        "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/206.189.239.39"
       }
@@ -26313,6 +26244,43 @@
           "tor15.quintex.com"
         ],
         "external_url": "https://metrics.torproject.org/rs.html#search/204.8.96.105"
+      }
+    },
+    {
+      "thing": [
+        "45.84.107.198"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket01i0).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket01i0",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-01.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.198"
       }
     },
     {
@@ -27508,7 +27476,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -28904,7 +28874,6 @@
           "Exit",
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -32011,43 +31980,6 @@
     },
     {
       "thing": [
-        "185.100.87.42"
-      ],
-      "type": "ip-only",
-      "description": "Tor relay node (flokinet1n12).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "flokinet1n12",
-        "flags": [
-          "Exit",
-          "Fast",
-          "Running",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "ro",
-        "country_name": "Romania",
-        "running": false,
-        "verified_host_names": null,
-        "external_url": "https://metrics.torproject.org/rs.html#search/185.100.87.42"
-      }
-    },
-    {
-      "thing": [
         "193.238.152.133"
       ],
       "type": "ip-only",
@@ -32997,6 +32929,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "Guard",
           "Running",
           "Stable",
           "V2Dir",
@@ -33549,6 +33482,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "Guard",
           "Running",
           "Stable",
           "V2Dir",
@@ -34357,7 +34291,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/147.90.234.213"
       }
@@ -34706,8 +34640,6 @@
         "flags": [
           "Exit",
           "Fast",
-          "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -34715,7 +34647,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": false,
+        "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/107.175.123.194"
       }
@@ -35069,7 +35001,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/147.90.235.22"
       }
@@ -35348,7 +35280,7 @@
         ],
         "country": "ch",
         "country_name": "Switzerland",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/179.43.133.50"
       }
@@ -35659,6 +35591,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -37284,45 +37217,6 @@
     },
     {
       "thing": [
-        "180.149.44.204"
-      ],
-      "type": "ip-only",
-      "description": "Tor relay node (ebaniynastrlcl).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "ebaniynastrlcl",
-        "flags": [
-          "Exit",
-          "Fast",
-          "HSDir",
-          "Running",
-          "Stable",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "az",
-        "country_name": "Azerbaijan",
-        "running": false,
-        "verified_host_names": null,
-        "external_url": "https://metrics.torproject.org/rs.html#search/180.149.44.204"
-      }
-    },
-    {
-      "thing": [
         "204.8.96.77"
       ],
       "type": "ip-only",
@@ -37633,6 +37527,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -41155,6 +41050,44 @@
     },
     {
       "thing": [
+        "185.130.47.58"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (privexnl1exit2).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "privexnl1exit2",
+        "flags": [
+          "Exit",
+          "Running",
+          "V2Dir",
+          "Valid"
+        ],
+        "country": "nl",
+        "country_name": "Netherlands",
+        "running": true,
+        "verified_host_names": [
+          "tor-exit-nl1.privex.cc"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/185.130.47.58"
+      }
+    },
+    {
+      "thing": [
         "204.8.96.67"
       ],
       "type": "ip-only",
@@ -43110,6 +43043,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "ro",
@@ -44069,43 +44003,6 @@
         "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/194.15.113.186"
-      }
-    },
-    {
-      "thing": [
-        "185.100.87.42"
-      ],
-      "type": "ip-only",
-      "description": "Tor relay node (flokinet1n14).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "flokinet1n14",
-        "flags": [
-          "Exit",
-          "Fast",
-          "Running",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "ro",
-        "country_name": "Romania",
-        "running": false,
-        "verified_host_names": null,
-        "external_url": "https://metrics.torproject.org/rs.html#search/185.100.87.42"
       }
     },
     {
@@ -45606,7 +45503,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/23.134.76.164"
       }
@@ -46136,47 +46033,6 @@
     },
     {
       "thing": [
-        "185.100.87.174"
-      ],
-      "type": "ip-only",
-      "description": "Tor relay node (flokinet1n5).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "flokinet1n5",
-        "flags": [
-          "Exit",
-          "Fast",
-          "HSDir",
-          "Running",
-          "Stable",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "ro",
-        "country_name": "Romania",
-        "running": false,
-        "verified_host_names": [
-          "torexit1.flokinet.net"
-        ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/185.100.87.174"
-      }
-    },
-    {
-      "thing": [
         "62.83.158.107"
       ],
       "type": "ip-only",
@@ -46645,6 +46501,43 @@
           "berlin01.tor-exit.artikel10.org"
         ],
         "external_url": "https://metrics.torproject.org/rs.html#search/185.220.101.23"
+      }
+    },
+    {
+      "thing": [
+        "45.84.107.198"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket01i4).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket01i4",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-01.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.198"
       }
     },
     {
@@ -47404,43 +47297,6 @@
         "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/203.55.81.2"
-      }
-    },
-    {
-      "thing": [
-        "185.100.87.42"
-      ],
-      "type": "ip-only",
-      "description": "Tor relay node (flokinet1n13).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "flokinet1n13",
-        "flags": [
-          "Exit",
-          "Fast",
-          "Running",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "ro",
-        "country_name": "Romania",
-        "running": false,
-        "verified_host_names": null,
-        "external_url": "https://metrics.torproject.org/rs.html#search/185.100.87.42"
       }
     },
     {
@@ -51673,6 +51529,7 @@
         "nickname": "feyre",
         "flags": [
           "Exit",
+          "Fast",
           "Running",
           "V2Dir",
           "Valid"
@@ -52532,6 +52389,43 @@
     },
     {
       "thing": [
+        "45.84.107.76"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket03i6).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket03i6",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-03.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.76"
+      }
+    },
+    {
+      "thing": [
         "192.42.116.43"
       ],
       "type": "ip-only",
@@ -53118,7 +53012,6 @@
         "nickname": "level9000",
         "flags": [
           "Exit",
-          "Fast",
           "Running",
           "Stable",
           "V2Dir",
@@ -53241,6 +53134,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -54588,7 +54482,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -54666,7 +54562,6 @@
         "nickname": "lillen",
         "flags": [
           "Exit",
-          "Fast",
           "Running",
           "Stable",
           "Valid"
@@ -54715,7 +54610,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/147.90.235.40"
       }
@@ -54876,6 +54771,43 @@
         "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/89.58.41.156"
+      }
+    },
+    {
+      "thing": [
+        "45.84.107.182"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket02i1).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket02i1",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-02.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.182"
       }
     },
     {
@@ -56312,7 +56244,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -57389,6 +57323,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -57704,7 +57639,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -57741,6 +57678,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -58031,7 +57969,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/147.90.234.214"
       }
@@ -58851,7 +58789,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -59169,7 +59109,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -62654,7 +62596,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/23.134.76.164"
       }
@@ -63142,6 +63084,43 @@
     },
     {
       "thing": [
+        "45.84.107.76"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket03i0).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket03i0",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-03.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.76"
+      }
+    },
+    {
+      "thing": [
         "185.220.101.14"
       ],
       "type": "ip-only",
@@ -63417,7 +63396,7 @@
     },
     {
       "thing": [
-        "198.167.206.248"
+        "198.167.206.247"
       ],
       "type": "ip-only",
       "description": "Tor relay node (europeantgah).",
@@ -63448,9 +63427,9 @@
         "country_name": "Sweden",
         "running": true,
         "verified_host_names": [
-          "c6a7cef8.vpn.njalla.net"
+          "c6a7cef7.vpn.njalla.net"
         ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/198.167.206.248"
+        "external_url": "https://metrics.torproject.org/rs.html#search/198.167.206.247"
       }
     },
     {
@@ -63894,48 +63873,6 @@
     },
     {
       "thing": [
-        "91.107.247.114"
-      ],
-      "type": "ip-only",
-      "description": "Tor relay node (m24exit).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "m24exit",
-        "flags": [
-          "Exit",
-          "Fast",
-          "Guard",
-          "HSDir",
-          "Running",
-          "Stable",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "de",
-        "country_name": "Germany",
-        "running": false,
-        "verified_host_names": [
-          "static.114.247.107.91.clients.your-server.de"
-        ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/91.107.247.114"
-      }
-    },
-    {
-      "thing": [
         "204.8.96.87"
       ],
       "type": "ip-only",
@@ -64201,6 +64138,43 @@
         "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/23.191.200.22"
+      }
+    },
+    {
+      "thing": [
+        "45.84.107.198"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket01i1).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket01i1",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-01.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.198"
       }
     },
     {
@@ -67193,7 +67167,6 @@
           "Exit",
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -68351,6 +68324,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -69073,7 +69047,7 @@
         ],
         "country": "nl",
         "country_name": "Netherlands",
-        "running": false,
+        "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/212.86.121.140"
       }
@@ -69707,7 +69681,7 @@
         ],
         "country": "ch",
         "country_name": "Switzerland",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/104.244.75.74"
       }
@@ -71800,6 +71774,43 @@
     },
     {
       "thing": [
+        "45.84.107.76"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket03i5).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket03i5",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-03.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.76"
+      }
+    },
+    {
+      "thing": [
         "171.25.193.131"
       ],
       "type": "ip-only",
@@ -72025,6 +72036,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -74874,7 +74886,7 @@
         ],
         "country": "my",
         "country_name": "Malaysia",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/103.91.65.44"
       }
@@ -75117,47 +75129,6 @@
           "ip-94-249-230-170.static.instantnode.eu"
         ],
         "external_url": "https://metrics.torproject.org/rs.html#search/94.249.230.170"
-      }
-    },
-    {
-      "thing": [
-        "185.100.87.174"
-      ],
-      "type": "ip-only",
-      "description": "Tor relay node (flokinet1n4).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "flokinet1n4",
-        "flags": [
-          "Exit",
-          "Fast",
-          "HSDir",
-          "Running",
-          "Stable",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "ro",
-        "country_name": "Romania",
-        "running": false,
-        "verified_host_names": [
-          "torexit1.flokinet.net"
-        ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/185.100.87.174"
       }
     },
     {
@@ -75892,6 +75863,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -76392,43 +76364,6 @@
     },
     {
       "thing": [
-        "185.100.87.42"
-      ],
-      "type": "ip-only",
-      "description": "Tor relay node (flokinet1n8).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "flokinet1n8",
-        "flags": [
-          "Exit",
-          "Fast",
-          "Running",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "ro",
-        "country_name": "Romania",
-        "running": false,
-        "verified_host_names": null,
-        "external_url": "https://metrics.torproject.org/rs.html#search/185.100.87.42"
-      }
-    },
-    {
-      "thing": [
         "204.8.96.150"
       ],
       "type": "ip-only",
@@ -76536,8 +76471,6 @@
         "nickname": "vol1",
         "flags": [
           "Exit",
-          "Fast",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -78821,7 +78754,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -79157,6 +79092,43 @@
           "tor47.quintex.com"
         ],
         "external_url": "https://metrics.torproject.org/rs.html#search/204.8.96.70"
+      }
+    },
+    {
+      "thing": [
+        "45.84.107.76"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket03i1).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket03i1",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-03.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.76"
       }
     },
     {
@@ -79739,7 +79711,7 @@
         ],
         "country": "de",
         "country_name": "Germany",
-        "running": false,
+        "running": true,
         "verified_host_names": [
           "berlin01.tor-exit.artikel10.org"
         ],
@@ -80627,7 +80599,7 @@
         ],
         "country": "sg",
         "country_name": "Singapore",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/5.104.86.6"
       }
@@ -81220,7 +81192,6 @@
           "Exit",
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -83580,6 +83551,43 @@
     },
     {
       "thing": [
+        "45.84.107.198"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket01i6).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket01i6",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-01.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.198"
+      }
+    },
+    {
+      "thing": [
         "23.191.200.5"
       ],
       "type": "ip-only",
@@ -83817,6 +83825,43 @@
           "exit-mo13.tor-relay.triplebit.net"
         ],
         "external_url": "https://metrics.torproject.org/rs.html#search/103.17.154.204"
+      }
+    },
+    {
+      "thing": [
+        "45.84.107.198"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket01i3).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket01i3",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-01.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.198"
       }
     },
     {
@@ -85738,7 +85783,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/147.90.235.22"
       }
@@ -86003,6 +86048,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "ro",
@@ -86088,47 +86134,6 @@
         "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/185.246.190.137"
-      }
-    },
-    {
-      "thing": [
-        "185.100.87.174"
-      ],
-      "type": "ip-only",
-      "description": "Tor relay node (flokinet1n6).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "flokinet1n6",
-        "flags": [
-          "Exit",
-          "Fast",
-          "HSDir",
-          "Running",
-          "Stable",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "ro",
-        "country_name": "Romania",
-        "running": false,
-        "verified_host_names": [
-          "torexit1.flokinet.net"
-        ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/185.100.87.174"
       }
     },
     {
@@ -86851,6 +86856,7 @@
       "meta": {
         "nickname": "whydragonsfly",
         "flags": [
+          "BadExit",
           "Exit",
           "Fast",
           "Guard",
@@ -87267,7 +87273,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/147.90.234.214"
       }
@@ -87979,6 +87985,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "ro",
@@ -89267,45 +89274,6 @@
     },
     {
       "thing": [
-        "94.183.167.67"
-      ],
-      "type": "ip-only",
-      "description": "Tor relay node (MyExitNode3769).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "MyExitNode3769",
-        "flags": [
-          "Exit",
-          "Fast",
-          "Guard",
-          "Running",
-          "Stable",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "pl",
-        "country_name": "Poland",
-        "running": false,
-        "verified_host_names": null,
-        "external_url": "https://metrics.torproject.org/rs.html#search/94.183.167.67"
-      }
-    },
-    {
-      "thing": [
         "204.8.96.182"
       ],
       "type": "ip-only",
@@ -90218,6 +90186,7 @@
           "HSDir",
           "Running",
           "Stable",
+          "StaleDesc",
           "V2Dir",
           "Valid"
         ],
@@ -90907,43 +90876,6 @@
     },
     {
       "thing": [
-        "185.100.87.42"
-      ],
-      "type": "ip-only",
-      "description": "Tor relay node (flokinet1n15).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "flokinet1n15",
-        "flags": [
-          "Exit",
-          "Fast",
-          "Running",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "ro",
-        "country_name": "Romania",
-        "running": false,
-        "verified_host_names": null,
-        "external_url": "https://metrics.torproject.org/rs.html#search/185.100.87.42"
-      }
-    },
-    {
-      "thing": [
         "204.8.96.86"
       ],
       "type": "ip-only",
@@ -91531,6 +91463,43 @@
     },
     {
       "thing": [
+        "45.84.107.182"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket02i3).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket02i3",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-02.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.182"
+      }
+    },
+    {
+      "thing": [
         "217.216.113.161"
       ],
       "type": "ip-only",
@@ -91555,6 +91524,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -91953,6 +91923,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "us",
@@ -92645,7 +92616,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/147.90.235.40"
       }
@@ -92690,6 +92661,43 @@
           "tor36.quintex.com"
         ],
         "external_url": "https://metrics.torproject.org/rs.html#search/204.8.96.85"
+      }
+    },
+    {
+      "thing": [
+        "45.84.107.182"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket02i4).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket02i4",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-02.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.182"
       }
     },
     {
@@ -92984,6 +92992,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -92992,7 +93001,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/23.134.76.164"
       }
@@ -93032,7 +93041,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/147.90.235.22"
       }
@@ -94650,6 +94659,43 @@
         "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/89.58.26.216"
+      }
+    },
+    {
+      "thing": [
+        "45.84.107.76"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket03i2).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket03i2",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-03.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.76"
       }
     },
     {
@@ -96363,47 +96409,6 @@
     },
     {
       "thing": [
-        "185.100.87.174"
-      ],
-      "type": "ip-only",
-      "description": "Tor relay node (flokinet1n1).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "flokinet1n1",
-        "flags": [
-          "Exit",
-          "Fast",
-          "HSDir",
-          "Running",
-          "Stable",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "ro",
-        "country_name": "Romania",
-        "running": false,
-        "verified_host_names": [
-          "torexit1.flokinet.net"
-        ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/185.100.87.174"
-      }
-    },
-    {
-      "thing": [
         "80.67.167.81"
       ],
       "type": "ip-only",
@@ -96674,6 +96679,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "Guard",
           "Running",
           "Stable",
           "V2Dir",
@@ -98101,6 +98107,80 @@
           "tor-exit-anonymizer.appliedprivacy.net"
         ],
         "external_url": "https://metrics.torproject.org/rs.html#search/109.70.100.9"
+      }
+    },
+    {
+      "thing": [
+        "45.84.107.76"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket03i4).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket03i4",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-03.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.76"
+      }
+    },
+    {
+      "thing": [
+        "45.84.107.198"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket01i2).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket01i2",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-01.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.198"
       }
     },
     {
@@ -101593,7 +101673,6 @@
           "Exit",
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -101601,7 +101680,7 @@
         ],
         "country": "ch",
         "country_name": "Switzerland",
-        "running": false,
+        "running": true,
         "verified_host_names": [
           "tor-exit.sylu.net"
         ],
@@ -101795,7 +101874,7 @@
         ],
         "country": "it",
         "country_name": "Italy",
-        "running": true,
+        "running": false,
         "verified_host_names": [
           "tor-exit.it.localenby.is"
         ],
@@ -101842,6 +101921,43 @@
           "tor93.quintex.com"
         ],
         "external_url": "https://metrics.torproject.org/rs.html#search/204.8.96.182"
+      }
+    },
+    {
+      "thing": [
+        "45.84.107.76"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket03i3).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket03i3",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-03.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.76"
       }
     },
     {
@@ -102128,43 +102244,6 @@
     },
     {
       "thing": [
-        "185.100.87.42"
-      ],
-      "type": "ip-only",
-      "description": "Tor relay node (flokinet1n9).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "flokinet1n9",
-        "flags": [
-          "Exit",
-          "Fast",
-          "Running",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "ro",
-        "country_name": "Romania",
-        "running": false,
-        "verified_host_names": null,
-        "external_url": "https://metrics.torproject.org/rs.html#search/185.100.87.42"
-      }
-    },
-    {
-      "thing": [
         "185.129.62.62"
       ],
       "type": "ip-only",
@@ -102409,6 +102488,43 @@
     },
     {
       "thing": [
+        "45.84.107.182"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket02i7).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket02i7",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-02.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.182"
+      }
+    },
+    {
+      "thing": [
         "204.8.96.71"
       ],
       "type": "ip-only",
@@ -102568,47 +102684,6 @@
           "tor100.quintex.com"
         ],
         "external_url": "https://metrics.torproject.org/rs.html#search/204.8.96.189"
-      }
-    },
-    {
-      "thing": [
-        "185.100.87.174"
-      ],
-      "type": "ip-only",
-      "description": "Tor relay node (flokinet1n3).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "flokinet1n3",
-        "flags": [
-          "Exit",
-          "Fast",
-          "HSDir",
-          "Running",
-          "Stable",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "ro",
-        "country_name": "Romania",
-        "running": false,
-        "verified_host_names": [
-          "torexit1.flokinet.net"
-        ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/185.100.87.174"
       }
     },
     {
@@ -103913,7 +103988,7 @@
         ],
         "country": "de",
         "country_name": "Germany",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/46.165.194.73"
       }
@@ -104223,7 +104298,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -106294,46 +106371,6 @@
     },
     {
       "thing": [
-        "185.100.87.174"
-      ],
-      "type": "ip-only",
-      "description": "Tor relay node (flokinet1).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "flokinet1",
-        "flags": [
-          "Exit",
-          "Fast",
-          "Running",
-          "Stable",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "ro",
-        "country_name": "Romania",
-        "running": false,
-        "verified_host_names": [
-          "torexit1.flokinet.net"
-        ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/185.100.87.174"
-      }
-    },
-    {
-      "thing": [
         "171.25.193.81"
       ],
       "type": "ip-only",
@@ -107489,6 +107526,43 @@
     },
     {
       "thing": [
+        "45.84.107.182"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket02i5).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket02i5",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-02.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.182"
+      }
+    },
+    {
+      "thing": [
         "103.17.154.221"
       ],
       "type": "ip-only",
@@ -108400,6 +108474,42 @@
           "tor-exit-read-me.dfri.se"
         ],
         "external_url": "https://metrics.torproject.org/rs.html#search/171.25.193.20"
+      }
+    },
+    {
+      "thing": [
+        "109.205.187.9"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (Baremo49).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "Baremo49",
+        "flags": [
+          "Exit",
+          "Running",
+          "V2Dir",
+          "Valid"
+        ],
+        "country": "nl",
+        "country_name": "Netherlands",
+        "running": true,
+        "verified_host_names": null,
+        "external_url": "https://metrics.torproject.org/rs.html#search/109.205.187.9"
       }
     },
     {
@@ -109970,7 +110080,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/216.203.20.50"
       }
@@ -110803,7 +110913,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -110974,6 +111086,43 @@
           "tor61.quintex.com"
         ],
         "external_url": "https://metrics.torproject.org/rs.html#search/204.8.96.150"
+      }
+    },
+    {
+      "thing": [
+        "45.84.107.182"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket02i6).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket02i6",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-02.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.182"
       }
     },
     {
@@ -112777,43 +112926,6 @@
     },
     {
       "thing": [
-        "185.100.87.42"
-      ],
-      "type": "ip-only",
-      "description": "Tor relay node (flokinet1n11).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "flokinet1n11",
-        "flags": [
-          "Exit",
-          "Fast",
-          "Running",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "ro",
-        "country_name": "Romania",
-        "running": false,
-        "verified_host_names": null,
-        "external_url": "https://metrics.torproject.org/rs.html#search/185.100.87.42"
-      }
-    },
-    {
-      "thing": [
         "204.8.96.114"
       ],
       "type": "ip-only",
@@ -114094,6 +114206,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "ro",
@@ -114301,7 +114414,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/147.90.235.22"
       }
@@ -114581,6 +114694,43 @@
     },
     {
       "thing": [
+        "45.84.107.76"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket03i7).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket03i7",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-03.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.76"
+      }
+    },
+    {
+      "thing": [
         "185.220.101.101"
       ],
       "type": "ip-only",
@@ -114695,7 +114845,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/147.90.234.214"
       }
@@ -116950,7 +117100,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/147.90.235.40"
       }
@@ -117351,6 +117501,43 @@
           "tor44.quintex.com"
         ],
         "external_url": "https://metrics.torproject.org/rs.html#search/204.8.96.67"
+      }
+    },
+    {
+      "thing": [
+        "45.84.107.198"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket01i7).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket01i7",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-01.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.198"
       }
     },
     {
@@ -118217,7 +118404,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/147.90.234.213"
       }
@@ -120333,7 +120520,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/147.90.235.40"
       }
@@ -120874,6 +121061,7 @@
         "flags": [
           "Exit",
           "Fast",
+          "Guard",
           "HSDir",
           "Running",
           "Stable",
@@ -121077,10 +121265,8 @@
         ],
         "country": "nl",
         "country_name": "Netherlands",
-        "running": true,
-        "verified_host_names": [
-          "node-a.exit.gripe"
-        ],
+        "running": false,
+        "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/195.20.205.214"
       }
     },
@@ -121597,47 +121783,6 @@
         "running": true,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/147.90.234.34"
-      }
-    },
-    {
-      "thing": [
-        "185.100.87.174"
-      ],
-      "type": "ip-only",
-      "description": "Tor relay node (flokinet1n2).",
-      "references": [
-        "https://onionoo.torproject.org/details"
-      ],
-      "mitre": [
-        {
-          "tactic": "Command and Control",
-          "techniques": [
-            "T1090",
-            "T1090.003"
-          ]
-        }
-      ],
-      "tags": [
-        "tor"
-      ],
-      "meta": {
-        "nickname": "flokinet1n2",
-        "flags": [
-          "Exit",
-          "Fast",
-          "HSDir",
-          "Running",
-          "Stable",
-          "V2Dir",
-          "Valid"
-        ],
-        "country": "ro",
-        "country_name": "Romania",
-        "running": false,
-        "verified_host_names": [
-          "torexit1.flokinet.net"
-        ],
-        "external_url": "https://metrics.torproject.org/rs.html#search/185.100.87.174"
       }
     },
     {
@@ -123409,7 +123554,6 @@
           "Exit",
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -123982,7 +124126,7 @@
         ],
         "country": "us",
         "country_name": "United States of America",
-        "running": true,
+        "running": false,
         "verified_host_names": null,
         "external_url": "https://metrics.torproject.org/rs.html#search/147.90.234.213"
       }
@@ -124304,6 +124448,43 @@
     },
     {
       "thing": [
+        "45.84.107.182"
+      ],
+      "type": "ip-only",
+      "description": "Tor relay node (r0cket02i2).",
+      "references": [
+        "https://onionoo.torproject.org/details"
+      ],
+      "mitre": [
+        {
+          "tactic": "Command and Control",
+          "techniques": [
+            "T1090",
+            "T1090.003"
+          ]
+        }
+      ],
+      "tags": [
+        "tor"
+      ],
+      "meta": {
+        "nickname": "r0cket02i2",
+        "flags": [
+          "Exit",
+          "Running",
+          "Valid"
+        ],
+        "country": "se",
+        "country_name": "Sweden",
+        "running": true,
+        "verified_host_names": [
+          "exit-02.tor.r0cket.net"
+        ],
+        "external_url": "https://metrics.torproject.org/rs.html#search/45.84.107.182"
+      }
+    },
+    {
+      "thing": [
         "45.91.250.107"
       ],
       "type": "ip-only",
@@ -124329,7 +124510,6 @@
           "Exit",
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -125058,7 +125238,9 @@
         "flags": [
           "Exit",
           "Fast",
+          "HSDir",
           "Running",
+          "Stable",
           "V2Dir",
           "Valid"
         ],
@@ -125707,7 +125889,6 @@
           "Exit",
           "Fast",
           "Guard",
-          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
@@ -125747,6 +125928,7 @@
           "Exit",
           "Fast",
           "Running",
+          "Stable",
           "Valid"
         ],
         "country": "ro",
@@ -125901,6 +126083,7 @@
           "Exit",
           "Fast",
           "Guard",
+          "HSDir",
           "Running",
           "Stable",
           "V2Dir",
